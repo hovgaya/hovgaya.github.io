@@ -7,9 +7,12 @@ Armenian Onomastic Ecology (AOE), founded and directed by Gayane R. Hovhannisyan
 |---|---|---|
 | Name "Armenian Onomastic Ecology (AOE)", concept presentation, website texts, design and maps as works | © Gayane R. Hovhannisyan, all rights reserved | Quotation with attribution is welcome; other reuse by written permission |
 | Software (code in index.html and chronotope.html) | © Gayane R. Hovhannisyan, all rights reserved (see LICENSE) | No reuse without written permission; embedded third-party libraries (d3, topojson-client) keep their ISC licences |
-| Derived datasets D1–D12, D14–D16 and their tables | CC BY 4.0 | Credit: "Hovhannisyan, G. R. (2026). Armenian Onomastic Ecology (AOE)" |
+| Derived datasets D1–D12, D14–D20, D22, D23 and their tables | CC BY 4.0 | Credit: "Hovhannisyan, G. R. (2026). Armenian Onomastic Ecology (AOE)" |
+| D21 (Stanisławów registers and marriage contracts) | CC BY-SA 4.0 | Share-alike required by the source translations |
+| D24 (monuments of Artsakh) | CC BY-SA 4.0 | Share-alike required by the source list (Armenian Wikipedia); records added from the list of the Scientific Research Center of the Historical and Cultural Heritage are credited to the Center |
+| Photos in img/artsakh/ | © Scientific Research Center of the Historical and Cultural Heritage, used with permission | Not covered by the dataset licences; Wikimedia Commons photos are shown from Commons under their own licences |
 | D13 (derived from Onomastikon) | CC BY-SA 4.0 | Share-alike required by the source |
-| Epigraphic datasets S1–S15 derived from ArtsakhEpiC | CC BY-NC 4.0 | Non-commercial required by the source |
+| Epigraphic datasets of the pilot study (S1–S15) | CC BY 4.0, except S2–S6, S10, S11–S12 and S14 | S2–S6, S10, S11–S12 and S14 (all scripts and their outputs) are CC BY-NC 4.0 (non-commercial). S10 is derived from ArtsakhEpiC, whose licence requires it |
 | Third-party sources | Their own licences | Listed under Sources on the Data tab; record-level source files are not redistributed |
 
 Moral rights of the author, including the right to be named as the originator of AOE,
