@@ -166,10 +166,10 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
     <a class="card" href="chronotope.html"><span class="eyebrow">Maps</span>
       <h3>Place Names <small>natural features, settlements</small></h3>
       <p>The Chronotope: Armenian place-names appearing and fading on the map from 3026 BC to AD 2026.</p>
-      <p class="note">2,986 dated place-names · Bitlis province 1912–1914: 210 settlements</p>
+      <p class="note">2,965 dated place-names · Bitlis province 1912–1914: 210 settlements</p>
       <div class="hyc" lang="hy"><h3>Տեղանուններ <small>բնական օբյեկտներ, բնակավայրեր</small></h3>
       <p>Քրոնոտոպ. հայերեն տեղանունները քարտեզին հայտնվում ու մարում են մ.թ.ա. 3026-ից մինչև մ.թ. 2026 թ.։</p>
-      <p class="note">2986 թվագրված տեղանուն · Բիթլիսի նահանգ, 1912–1914՝ 210 բնակավայր</p></div></a>
+      <p class="note">2965 թվագրված տեղանուն · Բիթլիսի նահանգ, 1912–1914՝ 210 բնակավայր</p></div></a>
     <a class="card" href="monuments.html"><span class="eyebrow">Maps</span>
       <h3>Monuments</h3>
       <p>Monuments created by Armenians: anchors of presence that hold memory and often outlive the people and settlements that raised them.</p>
@@ -357,14 +357,38 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
 
 <!-- ABOUT -->
 <section id="v-about" data-view="about" hidden>
-  <h2>About the project</h2>
-  <p>The Armenian Onomastic Ecology (AOE) follows Armenian names as strings of parts across the homeland and the diaspora. Each name is divided into its segments: a priestly prefix, a root, an origin marker, a lineage suffix. Each change is recorded as an operation on one segment, made by an identifiable agent and attested in a named source. The site brings together the data of a pilot study of epigraphic names with a growing set of diaspora datasets, a register of research on Armenian names and the animated map <a href="chronotope.html">Chronotope</a>.</p>
-  <p>The epigraphic data of the pilot study (series S) and the diaspora datasets (series D) are kept apart. They are numbered separately, shown in separate map layers and not merged.</p>
+  <div class="aoe-intro band" data-k="about" role="region" aria-label="About the project"><div class="bar"><h2 data-lang="en">About the project</h2><h2 data-lang="hy" lang="hy" hidden>Նախագծի մասին</h2><span class="lg"><button type="button" data-l="en">EN</button> <button type="button" data-l="hy" lang="hy">ՀԱՅ</button></span><button type="button" class="x" title="Close">✕</button></div>
+  <div data-lang="en">
+  <p><b>Vision.</b> Proper names are not mere linguistic labels; they are living carriers of historical continuity, cultural identity and spatial memory. Just as biological ecosystems face degradation, displacement and extinction, the onomastic landscape — personal names, place-names and historical monuments — undergoes continuous transformation, marginalisation and erasure. The Armenian Onomastic Ecology (AOE) is an interdisciplinary framework that unites classical onomastics with computational linguistics to document, analyse and safeguard the Armenian naming environment across historical and contemporary sources.</p>
+  <p><b>The named entity as an onomastic unit.</b> The named entity (Armenian <span lang="hy">գոյակ</span>, distinct from the common noun, <span lang="hy">գոյական</span>) is the fundamental unit of onomastics. Every proper name in discourse is an ecological unit within a wider textual and historical habitat. Treated as ecological indicators, names show how they emerge, coexist, compete, transform or vanish over time.</p>
+  <p><b>Three categories.</b> The ecology covers everything that bears an Armenian name, in three large categories:</p>
+  <ul style="max-width:78ch">
+    <li><b>People's names</b> — individuals and families. A name is read as a string of segments (a priestly prefix, a root, an origin marker, a lineage suffix); each change is an operation on one segment, made by an identifiable agent and attested in a named source.</li>
+    <li><b>Place names</b> — natural features and settlements. On the <a href="chronotope.html">Chronotope</a> Armenia appears as a time-space whose centres arise and are lost: each Armenian name comes into view at its first record and fades after its last, against the states that held Armenian lands.</li>
+    <li><b>Monuments</b> — the evidence of human presence and culture. A monument created by Armenians — a church, a khachkar, a cemetery, a fortress, a bridge, a spring, a vishap — is an anchor of presence: it holds memory and often outlives the people and the settlements that raised it, so it forms a category of its own, distinct from the name of its village.</li>
+  </ul>
+  <p>The categories follow comprehensive Armenian named-entity recognition (<span lang="hy">ՀԳՃ, հայ գոյակի ճանաչում</span>), which adds MONUMENT to the usual person and location classes, so that man-made landmarks are tracked apart from the settlements around them.</p>
+  <p><b>An open invitation.</b> AOE is an evolving discipline and an open invitation to linguists, historians, computer scientists and heritage specialists. By combining philological precision with automated recognition, it aims to keep every name, place and monument visible, verifiable and alive in the digital age.</p>
+  <p class="note">Epigraphic material is cited from the projects that published it, among them the Endangered Archives Programme collection EAP1721. The epigraphic data (series S) and the other datasets (series D) are numbered separately and not merged.</p>
+  </div>
+  <div data-lang="hy" hidden>
+  <p lang="hy"><b>Տեսլական։</b> Հատուկ անունները պարզապես լեզվական պիտակներ չեն. դրանք պատմական շարունակականության, մշակութային ինքնության և տարածական հիշողության կենդանի կրողներ են։ Ինչպես կենսաբանական էկոհամակարգերն են ենթարկվում քայքայման, տեղահանման և ոչնչացման, այնպես էլ անվանաբանական բնապատկերը՝ անձնանունները, տեղանունները և պատմական հուշարձանները, անընդհատ փոխակերպվում է, մղվում լուսանցք և ջնջվում։ Հայոց անվանաբանական էկոլոգիան միջգիտակարգային համակարգ է, որը միավորում է դասական անվանաբանությունը և համակարգչային լեզվաբանությունը՝ պատմական և արդի աղբյուրներում հայոց անվանական միջավայրը փաստագրելու, վերլուծելու և պահպանելու համար։</p>
+  <p lang="hy"><b>Գոյակը՝ որպես անվանաբանական միավոր։</b> Գոյակը (named entity), որը տարբերվում է հասարակ գոյականից, անվանաբանության հիմնական միավորն է։ Խոսույթի մեջ յուրաքանչյուր հատուկ անուն էկոլոգիական միավոր է՝ ավելի լայն տեքստային և պատմական միջավայրում։ Երբ անունները դիտարկվում են որպես էկոլոգիական ցուցիչներ, երևում է, թե ինչպես են դրանք ժամանակի ընթացքում ծագում, համագոյակցում, մրցում, փոխակերպվում կամ անհետանում։</p>
+  <p lang="hy"><b>Երեք կատեգորիա։</b> Էկոլոգիան ընդգրկում է այն ամենը, ինչ կրում է հայերեն անուն, երեք մեծ կատեգորիայում.</p>
+  <ul style="max-width:78ch">
+    <li lang="hy"><b>Մարդկանց անուններ</b>՝ անհատներ և ընտանիքներ։ Անունը կարդացվում է որպես բաղադրիչների շարան (հոգևորական նախածանց, արմատ, ծագման ցուցիչ, տոհմային վերջածանց). յուրաքանչյուր փոփոխություն մեկ բաղադրիչի վրա կատարված գործողություն է՝ որոշակի գործողի կողմից և անվանված աղբյուրում վկայված։</li>
+    <li lang="hy"><b>Տեղանուններ</b>՝ բնական օբյեկտներ և բնակավայրեր։ <a href="chronotope.html">Քրոնոտոպում</a> Հայաստանը ներկայանում է որպես ժամանակատարածք, որի կենտրոնները ծագում են ու կորչում. յուրաքանչյուր հայերեն անուն հայտնվում է իր առաջին վկայությամբ և մարում վերջինից հետո՝ հայկական հողերը ներառած պետությունների ֆոնին։</li>
+    <li lang="hy"><b>Հուշարձաններ</b>՝ մարդու ներկայության և մշակույթի վկայություններ։ Հայի ստեղծած հուշարձանը՝ եկեղեցին, խաչքարը, գերեզմանոցը, ամրոցը, կամուրջը, աղբյուրը, վիշապաքարը, ներկայության խարիսխ է. այն պահում է հիշողությունը և հաճախ գոյատևում է իրեն կերտած մարդկանցից ու բնակավայրերից, ուստի կազմում է առանձին կատեգորիա՝ տարբեր իր գյուղի անունից։</li>
+  </ul>
+  <p lang="hy">Կատեգորիաները հետևում են հայ գոյակի համապարփակ ճանաչմանը (ՀԳՃ), որը սովորական անձի և տեղի դասերին ավելացնում է ՀՈՒՇԱՐՁԱՆ դասը, որպեսզի մարդու կերտած հուշարձանները հետևվեն իրենց շրջապատող բնակավայրերից առանձին։</p>
+  <p lang="hy"><b>Բաց հրավեր։</b> Հայոց անվանաբանական էկոլոգիան զարգացող գիտակարգ է և բաց հրավեր լեզվաբաններին, պատմաբաններին, համակարգչային գիտնականներին և ժառանգության մասնագետներին։ Միավորելով բանասիրական ճշգրտությունը և ավտոմատ ճանաչումը՝ այն նպատակ ունի թվային դարում տեսանելի, ստուգելի և կենդանի պահել յուրաքանչյուր անուն, վայր և հուշարձան։</p>
+  <p class="note" lang="hy">Վիմագրական նյութը մեջբերվում է այն հրապարակած նախագծերից, այդ թվում՝ Վտանգված արխիվների ծրագրի EAP1721 հավաքածուից։ Վիմագրական տվյալները (S շարք) և մյուս տվյալները (D շարք) համարակալվում են առանձին և չեն միաձուլվում։</p>
+  </div></div><button type="button" class="aoe-intro-open inline" data-k="about" hidden>ⓘ About · Նախագծի մասին</button>
 
-  <h3>People and roles</h3>
+  <h3>Founder and director</h3>
   <div class="tbl"><table><thead><tr><th>Name</th><th>Role</th><th>Contribution</th><th>ORCID</th></tr></thead><tbody>
     <tr><td>Gayane R. Hovhannisyan</td><td>Founder and director</td><td>Concept of the onomastic ecology and the segment model; coding of all datasets; design and editing of the site</td><td><a href="https://orcid.org/0000-0002-3480-3755" target="_blank" rel="noopener">0000-0002-3480-3755</a></td></tr>
-    <tr><td>Hamest Tamrazyan</td><td>Co-author of the pilot article</td><td>Independent second coding pass of the epigraphic data (series S), from which inter-annotator agreement is computed</td><td><a href="https://orcid.org/0000-0001-9630-0195" target="_blank" rel="noopener">0000-0001-9630-0195</a></td></tr>
+
   </tbody></table></div>
   <p class="note">The editors, translators and compilers of every source are credited with the dataset that uses it (Sources › Data). AI use: Claude (Anthropic) was used to write and test the processing scripts, to prepare first-pass coding for human checking and to build the site. All coding is checked by the founder, who takes responsibility for the content.</p>
 
@@ -373,8 +397,7 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
   <ul>
     <li><b>Recorded form first.</b> Every name enters as written in its source. Normalised forms and segment readings are kept in separate fields, so the reading can always be compared with the record.</li>
     <li><b>Evidential status on every reading.</b> <i>Observed</i>: explicit in the source. <i>Inferred</i>: produced by analysis. <i>Hypothesised</i>: proposed and awaiting evidence. <i>Reported</i>: stated in a secondary account (an interview, a family history) and not yet checked against a record.</li>
-    <li><b>Two independent passes for the epigraphic data.</b> The series S coding was made twice, by two coders working separately. Agreement (Cohen's κ): segments 0.82, naming templates 0.73, operations 0.42.</li>
-    <li><b>Diaspora data in first pass.</b> The D-series coding is a first pass. Classes marked "provisional" or "not linked" await manual review.</li>
+    <li><b>First-pass coding.</b> The coding is a first pass. Classes marked "provisional" or "not linked" await manual review.</li>
     <li><b>One string, all its sources.</b> A name attested in several records appears once on the map, with every source listed.</li>
   </ul>
 
@@ -387,7 +410,7 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
     <tr><td class="mono">D1–D5</td><td>Armenian Immigration Project, North America to 1939</td><td class="n">78,501</td><td>entries (aggregates only)</td></tr>
     <tr><td class="mono">D13</td><td>Onomastikon names for Armenia and Classical Armenian names for others</td><td class="n">32</td><td>names</td></tr>
     <tr><td class="mono">D15</td><td><i>A Gazetteer of the World</i> (1856)</td><td class="n">236</td><td>entries</td></tr>
-    <tr><td class="mono">D16</td><td>Chronotope, 3026 BC – AD 2026</td><td class="n">2,986</td><td>dated place-names</td></tr>
+    <tr><td class="mono">D16</td><td>Chronotope, 3026 BC – AD 2026</td><td class="n">2,965</td><td>dated place-names</td></tr>
     <tr><td class="mono">D17</td><td>Bitlis province, 1912–1914</td><td class="n">210</td><td>settlements</td></tr>
     <tr><td class="mono">D20</td><td>Wikidata and English Wikipedia</td><td class="n">5,581</td><td>persons</td></tr>
     <tr><td class="mono">D21</td><td>Stanisławów registers, 1703–1834</td><td class="n">5,164</td><td>person mentions (2,456 strings)</td></tr>
@@ -401,8 +424,7 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
   <h3>Known gaps</h3>
   <ul>
     <li>The bilingual stones are placed at city level. Individual graves and cemeteries are not yet located.</li>
-    <li>The second-pass coding files and the agreement scripts of the pilot study will be published with the article.</li>
-    <li>The D-series coding is a first pass and has not yet been double-coded.</li>
+    <li>The coding is a first pass and has not yet been double-coded.</li>
     <li>Two nodes of the Arathoon thread (Singapore, Jakarta) are reported in an interview and not yet checked. The family archive in Los Angeles is still to be verified.</li>
     <li>Chronotope dates are first and last attestations in the sources used, not dates of foundation or abandonment.</li>
     <li>Translated and wholly replaced names leave no formal trace. Only linked records reveal them, so lists scored by form undercount them.</li>
@@ -410,13 +432,13 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
   </ul>
 
   <h2 style="margin-top:32px">Identifiers and citation</h2>
-  <p>Every dataset has a permanent identifier: S1–S15 for the pilot study, D1 onward for the diaspora data. From 1 December 2026, identifiers are not renumbered or reused. A replaced dataset keeps its number with a new version date.</p>
+  <p>Every dataset has a permanent identifier: S1–S15 for the epigraphic data, D1 onward for the other datasets. From 1 December 2026, identifiers are not renumbered or reused. A replaced dataset keeps its number with a new version date.</p>
   <p><b>The site:</b> Hovhannisyan, G. R. (2026). <i>Armenian Onomastic Ecology (AOE)</i> [research platform: website, datasets and software]. https://hovgaya.github.io/ (accessed <span id="cite-date"></span>).</p>
   <p><b>A dataset:</b> Hovhannisyan, G. R. (2026). <i>The Arathoon thread</i> (AOE dataset D23). In <i>Armenian Onomastic Ecology (AOE)</i>. https://hovgaya.github.io/data/D23_arathoon_thread.csv</p>
   <p>Machine-readable citation: <a href="CITATION.cff">CITATION.cff</a>. Licences: <a href="LICENSES.md">LICENSES.md</a>.</p>
 
   <h3>Download</h3>
-  <p><a href="data/AOE_datasets_all.zip">AOE_datasets_all.zip</a> contains all published datasets of the D-series and the bibliography, with a manifest (file, dataset, size, SHA-256 checksum), the licences and the citation file. The pilot study's files (series S) are published separately with the article.</p>
+  <p><a href="data/AOE_datasets_all.zip">AOE_datasets_all.zip</a> contains all published datasets of the D-series and the bibliography, with a manifest (file, dataset, size, SHA-256 checksum), the licences and the citation file. The epigraphic files (series S) are published separately.</p>
 </section>
 
 <!-- DATA -->
@@ -459,7 +481,7 @@ footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--rule);font-si
     <tr><td class="mono">D13</td><td>Onomastikon: 10 names for Armenia in other languages (Old Persian, Elamite, Akkadian, Greek …) and 22 Classical Armenian names for other peoples and places, each with dates and primary references</td><td>CC BY-SA 4.0 (derived; Onomastikon cited)</td></tr>
     <tr><td class="mono">D15</td><td>Armenian toponyms in <i>A Gazetteer of the World</i> (1856): 236 entries, of which 226 toponyms of the historical Armenian provinces (115 placed on the map) and 10 records of Armenian presence beyond the homeland; 1856 forms, variants and page links; selection script</td><td>CC BY 4.0 (selection); source text public domain</td></tr>
     <tr><td class="mono">D17</td><td>Armenian settlements of the northern, eastern and western districts of Bitlis province, 1912–1914 (Bulanukh, Manazkert, Vardo, Khlat, Genj, Chapaghjur): 210 settlements with name variants, district and, where stated, the Armenian population of 1914. Name status: 37 names continue in today's form, 58 villages were renamed, and 115 names are lost (not found in any current gazetteer; placed approximately within their 1914 district). All 210 are on the <a href="chronotope.html">Chronotope</a> map, coloured by name status</td><td>CC BY 4.0 (AOE table); article cited, not redistributed</td></tr>
-    <tr><td class="mono">D16</td><td>Chronotope name records, 3026 BC – AD 2026: 2,986 dated Armenian-language place-names within historical Armenia (non-Armenian forms and places outside Armenia kept in separate reference files) with language, date basis and source, behind the animated map <a href="chronotope.html">Chronotope</a>; built from Pleiades, Wikidata, D13, D17 and GeoNames</td><td>CC BY 4.0 (compilation); component licences under Sources</td></tr>
+    <tr><td class="mono">D16</td><td>Chronotope name records, 3026 BC – AD 2026: 2,965 dated Armenian-language place-names within historical Armenia (non-Armenian forms and places outside Armenia kept in separate reference files) with language, date basis and source, behind the animated map <a href="chronotope.html">Chronotope</a>; built from Pleiades, Wikidata, D13, D17 and GeoNames</td><td>CC BY 4.0 (compilation); component licences under Sources</td></tr>
 <!--D20ROW-->    <tr><td class="mono">D20</td><td><a href="data/D20_wikidata_armenian_names.csv">Armenian names in Wikidata and English Wikipedia</a>: 5,581 persons (ethnic Armenians in Wikidata; Wikipedia categories of people of Armenian descent and Armenian emigrants) with the Armenian-script and the foreign form of the name, birth and death places with coordinates, environment of birth, surname segmented (PREFIX, BASE, LIN) and the operation on each segment</td><td>CC BY 4.0 (AOE coding); Wikidata CC0</td></tr>
 <!--D21ROW-->    <tr><td class="mono">D21</td><td>Stanisławów Armenian Catholic registers (baptisms 1703–1834, deaths 1715–1829) in the FKiDOP Polish translations: <a href="data/D21_stanislawow_registers_names.csv">5,164 person mentions</a> with role, year, recorded and restored form, origin and segments (D22 scheme); <a href="data/D21_stanislawow_strings.csv">2,456 distinct name strings</a>, each listed once with all its sources (merged with the 1739 census of D22); <a href="data/D21_kirorenki_armenian_polish_pairs.csv">93 Armenian–Polish surname pairs</a> from the bilingual marriage contracts 1693–1784</td><td>CC BY-SA 4.0 (names from the CC BY-SA baptism translations; the death book and the marriage contracts state no licence and are used for names only, no text reproduced); FKiDOP cited</td></tr>
 <!--D23ROW-->    <tr><td class="mono">D23</td><td><a href="data/D23_arathoon_thread.csv">The Arathoon thread</a>: one name, Յարութիւն → Arratoon/Aratoon/Arathoon, followed through 11 dated nodes (New Julfa, Calcutta, Iran, Sydney, England, Toronto, Singapore, Jakarta), each with recorded form, segment reading, operation, agent, evidential status, coordinates and source</td><td>CC BY 4.0 (AOE coding); sources cited</td></tr>

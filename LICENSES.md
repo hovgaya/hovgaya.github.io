@@ -11,6 +11,7 @@ Armenian Onomastic Ecology (AOE), founded and directed by Gayane R. Hovhannisyan
 | D21 (Stanisławów registers and marriage contracts) | CC BY-SA 4.0 | Share-alike required by the source translations |
 | D24 (monuments of Artsakh) | CC BY-SA 4.0 | Share-alike required by the source list (Armenian Wikipedia); records added from the list of the Scientific Research Center of the Historical and Cultural Heritage are credited to the Center |
 | D25 (vishaps of the Republic of Armenia) | CC BY-SA 4.0 | Share-alike required by the source lists (Armenian Wikipedia, Wikidata CC0); each photo keeps the author and licence of its Wikimedia Commons file |
+| Chronotope states layer (data/chronotope_states.js) | CC BY 4.0 | Territories from Cliopatria, Seshat Global History Databank (Bennett et al. 2025), clipped and simplified by AOE; Urartu 700–616 BC carries forward the 750–701 BC polygon; photos keep the author and licence of each Wikimedia Commons file |
 | Photos in img/artsakh/ | Scientific Research Center of the Historical and Cultural Heritage, srchch pilot v. 0.1 | Not covered by the dataset licences; Wikimedia Commons photos are shown from Commons under their own licences |
 | D13 (derived from Onomastikon) | CC BY-SA 4.0 | Share-alike required by the source |
 | Epigraphic datasets of the pilot study (S1–S15) | CC BY 4.0, except S2–S6, S10, S11–S12 and S14 | S2–S6, S10, S11–S12 and S14 (all scripts and their outputs) are CC BY-NC 4.0 (non-commercial). S10 is derived from ArtsakhEpiC, whose licence requires it |
