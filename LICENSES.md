@@ -6,7 +6,7 @@ Armenian Onomastic Ecology (AOE), founded and directed by Gayane R. Hovhannisyan
 | Part | Licence | Notes |
 |---|---|---|
 | Name "Armenian Onomastic Ecology (AOE)", concept presentation, website texts, design and maps as works | © Gayane R. Hovhannisyan, all rights reserved | Quotation with attribution is welcome; other reuse by written permission |
-| Software (code in index.html and chronotope.html) | © Gayane R. Hovhannisyan, all rights reserved (see LICENSE) | No reuse without written permission; embedded third-party libraries (d3, topojson-client) keep their ISC licences |
+| Software (code in index.html, monuments.html and chronotope.html) | © Gayane R. Hovhannisyan, all rights reserved (see LICENSE) | No reuse without written permission; third-party libraries in vendor/ keep their own licences: d3 7.9.0 and topojson-client 3.1.0 (ISC), Leaflet 1.9.4 (BSD-2-Clause, vendor/leaflet/LICENSE) |
 | Derived datasets D1–D12, D14–D20, D22, D23 and their tables | CC BY 4.0 | Credit: "Hovhannisyan, G. R. (2026). Armenian Onomastic Ecology (AOE)" |
 | D21 (Stanisławów registers and marriage contracts) | CC BY-SA 4.0 | Share-alike required by the source translations |
 | D24 (monuments of Artsakh) | CC BY-SA 4.0 | Share-alike required by the source list (Armenian Wikipedia); records added from the list of the Scientific Research Center of the Historical and Cultural Heritage are credited to the Center |
