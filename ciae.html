@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script id="aoe-ui-early">(function(){var l;try{l=localStorage.getItem("aoe-ui")}catch(e){}var h=document.documentElement;h.dataset.ui=l==="en"?"en":"hy";h.lang=h.dataset.ui})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscriptions of the Divan (CIAE) · Armenian Onomastic Ecology</title>
+<style>
+:root{--ink:#1f2328;--muted:#5b6470;--line:#d8dce1;--bg:#fbfaf7;--acc:#7a2e1e}
+*{box-sizing:border-box}
+html,body{margin:0;font:14px/1.45 Georgia,"Times New Roman",serif;color:var(--ink);background:var(--bg)}
+a{color:var(--acc)}
+</style>
+<style id="aoe-site-css">
+header{align-items:center}
+.aoe-nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px 2px;width:100%;font:12px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:4px;border-bottom:1px solid var(--line);margin-bottom:2px}
+.aoe-nav .brand{font:600 15px Georgia,serif;color:var(--ink);text-decoration:none;margin-right:12px}
+.aoe-nav .brand .hy{font-weight:400;color:var(--muted);font-size:13px;margin-left:8px;font-family:"Noto Serif Armenian","Sylfaen",Georgia,serif}
+.aoe-nav .sp{flex:1}
+.aoe-nav a.t{color:var(--muted);text-decoration:none;text-transform:uppercase;letter-spacing:.04em;padding:4px 8px;border-radius:3px}
+.aoe-nav a.t:hover{background:#ebe8e1}
+.aoe-nav a.t[aria-current="page"]{background:var(--ink);color:#fff}
+.aoe-intro-open.hdr{position:static;margin-left:auto}
+body .aoe-intro.over{top:96px;left:56px}
+@media (max-width:760px){
+ html,body{height:auto}
+ #wrap{display:block;height:auto}
+ header{padding:6px 10px;gap:4px 10px}
+ header h1{font-size:15px}
+ header small{font-size:12px}
+ .aoe-nav .brand{font-size:14px;width:100%;margin:0 0 2px}
+ .aoe-nav .brand .hy,.aoe-nav .sp{display:none}
+ .aoe-nav a.t{padding:3px 6px;font-size:11px}
+ #map{height:60vh;min-height:300px}
+ aside{border-left:0;border-top:1px solid var(--line);overflow:visible}
+ #ctrl{padding:8px 10px}
+ #yearrow{flex-wrap:wrap;gap:6px 8px}
+ #year{font-size:20px;min-width:0}
+ body .aoe-intro.over{left:8px;right:8px;top:8px;max-width:none;max-height:calc(100vh - 16px)}
+ .aoe-intro-open.hdr{margin-left:0}
+}
+</style>
+<style id="aoe-intro-css">
+.aoe-intro{font:14px/1.5 Georgia,"Times New Roman",serif;color:#1f2328;background:#fffdf7;border:1px solid #d8dce1;border-radius:6px;padding:12px 16px 10px;box-shadow:0 6px 20px #0002}
+.aoe-intro.band{box-shadow:none;margin:10px 0 14px;max-width:none}
+.aoe-intro.over{position:fixed;left:16px;top:64px;z-index:1500;max-width:min(540px,calc(100vw - 420px));max-height:calc(100vh - 90px);overflow:auto}
+@media (max-width:900px){.aoe-intro.over{max-width:calc(100vw - 32px)}}
+.aoe-intro .bar{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.aoe-intro h2{font-size:18px;margin:0;font-weight:600;flex:1}
+.aoe-intro .lg button,.aoe-intro .x,.aoe-intro-open{font:12px Georgia,serif;border:1px solid #d8dce1;background:#fff;border-radius:3px;padding:1px 7px;cursor:pointer;color:#5b6470}
+.aoe-intro .lg button[aria-pressed="true"]{background:#1f2328;color:#fff}
+.aoe-intro p{margin:6px 0;max-width:78ch}
+.aoe-intro [lang="hy"]{font-family:"Noto Serif Armenian","Sylfaen",Georgia,serif}
+.aoe-intro-open{position:fixed;left:16px;bottom:16px;z-index:1500}
+.aoe-intro-open.inline{position:static;margin:10px 0}
+</style>
+<script data-goatcounter="https://aoe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style id="aoe-i18n-css">html[data-ui="hy"] [data-lang="en"],html[data-ui="en"] [data-lang="hy"]{display:none!important}.ui-lang{display:inline-flex;gap:2px;margin-left:8px;align-items:center}.ui-lang button{font:500 12px "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.03em;border:1px solid #b9c2bf;background:transparent;color:inherit;padding:3px 8px;border-radius:3px;cursor:pointer}.ui-lang button[aria-pressed="true"]{background:#1e2a2f;color:#fff;border-color:#1e2a2f}</style>
+<style>
+#page{max-width:1100px;margin:0 auto;padding:0 14px 40px}
+header{padding:8px 14px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:600}header small{color:var(--muted)}
+#ctl{display:grid;grid-template-columns:1fr auto auto auto;gap:8px;align-items:center;margin:10px 0}
+#ctl input[type=search]{width:100%;font:inherit;padding:5px 7px;border:1px solid var(--line);border-radius:4px}
+#ctl select,#ctl label{font:13px Georgia,serif;color:var(--muted)}
+#lay{display:grid;grid-template-columns:330px 1fr;gap:16px;align-items:start}
+#list{border:1px solid var(--line);border-radius:4px;background:#fff;max-height:72vh;overflow:auto}
+#list .it{padding:6px 9px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px}
+#list .it:hover,#list .it.on{background:#f3efe6}
+#list .it .h{color:var(--muted);font-size:12px}
+#list .it .x{font-family:"Noto Serif Armenian","Sylfaen",Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#more{display:block;width:100%;font:13px Georgia,serif;padding:6px;border:0;background:#f6f3ec;cursor:pointer;color:var(--muted)}
+#rec{background:#fff;border:1px solid var(--line);border-radius:4px;padding:12px 16px;min-height:200px}
+#rec h2{font-size:18px;margin:0 0 4px;font-weight:600}
+#rec dl{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;margin:10px 0}
+#rec dt{color:var(--muted);font-size:13px}#rec dd{margin:0}
+.arm{font-family:"Noto Serif Armenian","Sylfaen",Georgia,serif}
+.tr{white-space:pre-wrap;font-size:15px;line-height:1.6;background:#faf8f2;border-left:3px solid var(--acc);padding:6px 10px}
+.cite{background:#f6f3ec;border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:13px;margin-top:10px}
+.cite b{display:block;margin-bottom:3px}
+.cite button{font:12px Georgia,serif;border:1px solid var(--line);background:#fff;border-radius:3px;padding:1px 7px;cursor:pointer;color:var(--muted);margin-top:5px}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:3px;padding:0 5px;margin-right:4px;color:var(--muted)}
+.tag.ok{border-color:#2a9d8f;color:#1d6f65}.tag.warn{border-color:#c2571a;color:#9a4413}
+.note{color:var(--muted);font-size:13px}
+.src p{max-width:90ch;font-size:13px}
+@media (max-width:760px){#lay{grid-template-columns:1fr}#ctl{grid-template-columns:1fr 1fr}#ctl input[type=search]{grid-column:1/3}#list{max-height:45vh}#rec dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="aoe-nav" aria-label="Site" data-hy-aria="Կայք"><a class="brand" href="index.html">Armenian Onomastic Ecology<span class="hy">Հայոց անվանաբանական էկոլոգիա</span></a><span class="sp"></span><a class="t" href="index.html#names"><span data-lang="en">Anthroponyms</span><span data-lang="hy" lang="hy">Մարդանուններ</span></a><a class="t" href="chronotope.html"><span data-lang="en">Place Names</span><span data-lang="hy" lang="hy">Տեղանուններ</span></a><a class="t" href="monuments.html"><span data-lang="en">Monuments</span><span data-lang="hy" lang="hy">Հուշարձաններ</span></a><a class="t" href="index.html#model"><span data-lang="en">Model</span><span data-lang="hy" lang="hy">Մոդել</span></a><a class="t" href="index.html#corpus" aria-current="page"><span data-lang="en">Sources</span><span data-lang="hy" lang="hy">Աղբյուրներ</span></a><a class="t" href="index.html#about"><span data-lang="en">About</span><span data-lang="hy" lang="hy">Նախագծի մասին</span></a><span class="ui-lang" role="group" aria-label="Լեզու · Language"><button type="button" data-ui-l="hy" lang="hy">ՀԱՅ</button><button type="button" data-ui-l="en" lang="en">EN</button></span></nav>
+  <h1><span data-lang="en">Inscriptions of the Divan (CIAE)</span><span data-lang="hy" lang="hy">Դիվանի արձանագրությունները (CIAE)</span></h1>
+  <small id="sum"></small>
+</header>
+<div id="page">
+<div class="aoe-intro band" data-k="ciae" role="region" aria-label="Introduction" data-hy-aria="Ներածություն"><div class="bar"><h2 data-lang="en">Inscriptions of the Divan</h2><h2 data-lang="hy" lang="hy" hidden>Դիվանի արձանագրությունները</h2><span class="lg"><button type="button" data-l="en">EN</button> <button type="button" data-l="hy" lang="hy">ՀԱՅ</button></span><button type="button" class="x" title="Close" data-hy-title="Փակել">✕</button></div>
+<div data-lang="en">
+<p>Inscriptions name the people who built, gave and remembered, and the places and monuments where they did so. The ten volumes of the <i>Divan hay vimagrut'yan</i> (<i>Corpus Inscriptionum Armenicarum</i>) are the fullest printed record of them. The Calfa team has turned the Divan into an open digital corpus, the CIAE: each inscription is a record with its volume, page and number in the printed edition, its heading, description and diplomatic transcription.</p>
+<p>This page shows that corpus as AOE dataset D31. As of the current records, it holds <span data-fill="n-en"></span> inscriptions from all ten volumes. Where a researcher has corrected a record on the CIAE site, the correction is shown in place of the machine reading. Every record cites the printed Divan first and then the CIAE record, and links to it; corrections to the text go to the CIAE through the <b>Edit</b> button on the record's own page.</p>
+</div>
+<div data-lang="hy" lang="hy" hidden>
+<p>Արձանագրությունները պահում են կառուցողների, նվիրատուների և հիշատակվողների անունները, նաև այն վայրերն ու հուշարձանները, որտեղ դա արվել է։ «Դիվան հայ վիմագրության» տասը պրակները դրանց ամենալիարժեք տպագիր ժողովածուն են։ Calfa խումբը Դիվանը վերածել է բաց թվային կորպուսի՝ CIAE-ի. յուրաքանչյուր արձանագրություն գրառում է՝ տպագիր հրատարակության պրակով, էջով և համարով, վերնագրով, նկարագրությամբ և դիվանագիտական վերծանությամբ։</p>
+<p>Այս էջը ներկայացնում է այդ կորպուսը որպես AOE-ի D31 տվյալաշար։ Այս պահի գրանցումներով այն պարունակում է <span data-fill="n-hy"></span> արձանագրություն բոլոր տասը պրակներից։ Եթե հետազոտողը CIAE կայքում ուղղել է գրառումը, մեքենայական ընթերցման փոխարեն ցուցադրվում է ուղղումը։ Յուրաքանչյուր գրառում նախ հղում է տպագիր Դիվանին, ապա CIAE գրառմանը՝ իր հասցեով. տեքստի ուղղումներն ուղարկվում են CIAE՝ գրառման էջի <b>Edit</b> կոճակով։</p>
+</div></div><button type="button" class="aoe-intro-open inline" data-k="ciae" hidden>ⓘ Introduction · Ներածություն</button>
+<span id="n-en" hidden></span><span id="n-hy" hidden></span>
+
+<div id="ctl">
+  <input type="search" id="q" placeholder="Search the transcription, heading or record number (e.g. ՍՈՒՐԲ, ՅԻՇԵՑԷՔ, v5-n27)" data-hy-ph="Որոնել վերծանության, վերնագրի կամ գրառման համարի մեջ (օր.՝ ՍՈՒՐԲ, ՅԻՇԵՑԷՔ, v5-n27)" aria-label="Search inscriptions" data-hy-aria="Որոնել արձանագրություններ">
+  <select id="vol" aria-label="Volume" data-hy-aria="Պրակ"></select>
+  <label><input type="checkbox" id="fold"> <span data-lang="en">fold spelling (Է/Ե, Ւ/Վ, Օ/Ո)</span><span data-lang="hy" lang="hy">ուղղագրական տարբերակներ (Է/Ե, Ւ/Վ, Օ/Ո)</span></label>
+  <label><input type="checkbox" id="onlyc"> <span data-lang="en">corrected only</span><span data-lang="hy" lang="hy">միայն ուղղվածները</span></label>
+</div>
+<div id="lay">
+  <div><div id="list"></div><button type="button" id="more" hidden></button></div>
+  <div id="rec"><p class="note"><span data-lang="en">Choose an inscription from the list, or open a record directly with its number in the address, e.g. ciae.html#v5-n27.</span><span data-lang="hy" lang="hy">Ընտրեք արձանագրությունը ցանկից կամ բացեք գրառումն անմիջապես՝ հասցեում նշելով համարը, օր.՝ ciae.html#v5-n27։</span></p></div>
+</div>
+
+<section class="src">
+<h3><span data-lang="en">Source, citation and licence</span><span data-lang="hy" lang="hy">Աղբյուր, հղում և արտոնագիր</span></h3>
+<div data-lang="en">
+<p><b>How to cite an inscription.</b> Cite the printed edition first, then the CIAE record with its address and the date it was consulted, as the CIAE asks. Each record above gives this citation, ready to copy, for example: Divan hay vimagrut'yan (Corpus Inscriptionum Armenicarum), vol. V, p. 20, no. 27. CIAE record v5-n27, https://epigraphy.calfa.fr/#/notice/v5-n27.</p>
+<p><b>The corpus.</b> Vidal-Gorène, C., Avetisyan, A., Matevosyan, E., Kirakosyan, S., Khurshudyan, V., &amp; Samvelian, P. (2026). Towards an Armenian Epigraphic Corpus. arXiv:2611.30603. <a href="https://arxiv.org/abs/2611.30603" target="_blank" rel="noopener">arxiv.org/abs/2611.30603</a>. Site: <a href="https://epigraphy.calfa.fr/" target="_blank" rel="noopener">epigraphy.calfa.fr</a>.</p>
+<p><b>The data.</b> CIAE, <i>Armenian inscriptions — data</i>, <a href="https://github.com/calfa-co/armenian-inscriptions-data" target="_blank" rel="noopener">github.com/calfa-co/armenian-inscriptions-data</a>, <span data-fill="ver-en"></span>. Licence: <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, confirmed by the CIAE team. A versioned release with a DOI is announced; this citation will then point to it.</p>
+<p><b>What AOE has done.</b> D31 keeps every field of the CIAE record as published. Where a correction exists, it is shown in place of the machine reading, and the record is marked "corrected"; the review status is the CIAE's. AOE adds one automatic check: whether the diplomatic brackets (⎡ ⎤, ⎣ ⎦, [ ]) of a transcription balance. A record that fails it is marked "check brackets"; this flags the text for a look at the scan, it does not say the reading is wrong. The diplomatic marks are kept exactly as in the source. The heading is the one printed in the Divan; the names of the monuments, from the introductions of the volumes, will come with the next CIAE release.</p>
+<p><b>Licence of D31.</b> D31 is derived from the CIAE data and is shared under the same licence, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>: reuse is free with attribution to the CIAE and to AOE, and works derived from it must be shared under the same licence. Download: <a href="data/D31_ciae_records.csv" data-goatcounter-click="download: data/D31_ciae_records.csv">D31_ciae_records.csv</a> (UTF-8; every row carries its permalink and its citation in English and Armenian).</p>
+</div>
+<div data-lang="hy" lang="hy" hidden>
+<p><b>Ինչպես հղել արձանագրությունը։</b> Նախ հղեք տպագիր հրատարակությունը, ապա CIAE գրառումը՝ իր հասցեով և դիտման ամսաթվով, ինչպես խնդրում է CIAE-ն։ Վերևում յուրաքանչյուր գրառում տալիս է այդ հղումը՝ պատճենելու համար, օրինակ՝ Դիվան հայ վիմագրության, պր. V, էջ 20, № 27։ CIAE գրառում v5-n27, https://epigraphy.calfa.fr/#/notice/v5-n27։</p>
+<p><b>Կորպուսը։</b> Vidal-Gorène, C., Avetisyan, A., Matevosyan, E., Kirakosyan, S., Khurshudyan, V., &amp; Samvelian, P. (2026). Towards an Armenian Epigraphic Corpus. arXiv:2611.30603. <a href="https://arxiv.org/abs/2611.30603" target="_blank" rel="noopener">arxiv.org/abs/2611.30603</a>։ Կայքը՝ <a href="https://epigraphy.calfa.fr/" target="_blank" rel="noopener">epigraphy.calfa.fr</a>։</p>
+<p><b>Տվյալները։</b> CIAE, <i>Armenian inscriptions — data</i>, <a href="https://github.com/calfa-co/armenian-inscriptions-data" target="_blank" rel="noopener">github.com/calfa-co/armenian-inscriptions-data</a>, <span data-fill="ver-hy"></span>։ Արտոնագիրը՝ <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hy" target="_blank" rel="noopener">CC BY-SA 4.0</a>, հաստատված CIAE խմբի կողմից։ Հայտարարված է DOI-ով տարբերակված թողարկում. դրանից հետո այս հղումը կուղղվի դրան։</p>
+<p><b>Ինչ է արել AOE-ն։</b> D31-ը պահում է CIAE գրառման բոլոր դաշտերը՝ ինչպես հրապարակված են։ Ուղղման առկայության դեպքում այն ցուցադրվում է մեքենայական ընթերցման փոխարեն, և գրառումը նշվում է «ուղղված»․ ստուգման կարգավիճակը CIAE-ինն է։ AOE-ն ավելացնում է մեկ ավտոմատ ստուգում՝ արդյոք վերծանության դիվանագիտական փակագծերը (⎡ ⎤, ⎣ ⎦, [ ]) հավասարակշռված են։ Չանցած գրառումը նշվում է «ստուգել փակագծերը». սա ազդանշան է՝ տեքստը համեմատելու լուսապատճենի հետ, և չի նշանակում, որ ընթերցումը սխալ է։ Դիվանագիտական նշանները պահվում են ճիշտ այնպես, ինչպես աղբյուրում։ Վերնագիրը Դիվանում տպվածն է. հուշարձանների անվանումները՝ պրակների ներածություններից, կգան CIAE-ի հաջորդ թողարկման հետ։</p>
+<p><b>D31-ի արտոնագիրը։</b> D31-ը ստացված է CIAE տվյալներից և տարածվում է նույն արտոնագրով՝ <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hy" target="_blank" rel="noopener">CC BY-SA 4.0</a>. վերաօգտագործումն ազատ է՝ CIAE-ին և AOE-ին հղելով, իսկ դրանից ստացված աշխատանքները պետք է տարածվեն նույն արտոնագրով։ Ներբեռնել՝ <a href="data/D31_ciae_records.csv" data-goatcounter-click="download: data/D31_ciae_records.csv">D31_ciae_records.csv</a> (UTF-8. յուրաքանչյուր տող ունի իր մշտական հղումը և հղման ձևը՝ անգլերեն և հայերեն)։</p>
+</div>
+</section>
+</div>
+<span id="ver-en" hidden></span><span id="ver-hy" hidden></span>
+<script src="data/D31_ciae_records.js"></script>
+<script>
+const R=window.AOE_CIAE,META=window.AOE_CIAE_META,BASE='https://epigraphy.calfa.fr/#/notice/';
+const RO=['','I','II','III','IV','V','VI','VII','VIII','IX','X'];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TT=(en,hy)=>'<span data-lang="en">'+en+'</span><span data-lang="hy" lang="hy">'+hy+'</span>';
+const fmt=n=>n.toLocaleString('en');
+document.getElementById('n-en').textContent=fmt(META.n);document.getElementById('n-hy').textContent=fmt(META.n);
+document.getElementById('ver-en').textContent='commit '+META.commit+' of '+META.commit_date+', accessed '+META.accessed;
+document.getElementById('ver-hy').textContent='commit '+META.commit+', '+META.commit_date+', դիտվել է '+META.accessed_hy;
+const vs=document.getElementById('vol');
+vs.innerHTML='<option value="0">'+'All volumes · Բոլոր պրակները'+'</option>'+RO.slice(1).map((r,i)=>`<option value="${i+1}">${r} (${fmt(META.per_volume[r])})</option>`).join('');
+// sign-insensitive normalisation: drop diplomatic marks, punctuation, spaces and line breaks
+const NORM=s=>s.toUpperCase().replace(/[⎡⎤⎣⎦\[\]\/\.\,։՝՛՜՞·:;\-\s\(\)]/g,'');
+const FOLD=s=>s.replace(/Է/g,'Ե').replace(/Ւ/g,'Վ').replace(/Օ/g,'Ո');
+R.forEach(r=>{r._k=NORM(r.tr+' '+r.mon);r._f=FOLD(r._k)});
+let hits=R,shown=0;const PAGE=200;
+function filter(){const q=document.getElementById('q').value.trim(),v=+vs.value,fo=document.getElementById('fold').checked,oc=document.getElementById('onlyc').checked;
+ const idq=/^v\d+-n\d+/i.test(q)?q.toLowerCase():null;let k=NORM(q);if(fo)k=FOLD(k);
+ hits=R.filter(r=>(!v||r.v===v)&&(!oc||r.st==='c')&&(idq?r.id.startsWith(idq):(!k||(fo?r._f:r._k).includes(k))));
+ shown=0;document.getElementById('list').innerHTML='';more();
+ document.getElementById('sum').innerHTML=fmt(hits.length)+' '+TT('of','/')+' '+fmt(META.n)+' '+TT('inscriptions','արձանագրություն')+' · '+META.corrected+' '+TT('corrected','ուղղված')}
+function more(){const L=document.getElementById('list'),b=document.getElementById('more');
+ L.insertAdjacentHTML('beforeend',hits.slice(shown,shown+PAGE).map(r=>`<div class="it" data-id="${r.id}"><div class="h">${RO[r.v]}, ${TT('p.','էջ')} ${esc(r.p)}, № ${esc(r.n)} · ${r.id}${r.st==='c'?' ✓':''}</div><div class="x">${esc(r.mon)} ${esc(r.tr.slice(0,90))}</div></div>`).join(''));
+ shown=Math.min(hits.length,shown+PAGE);b.hidden=shown>=hits.length;b.innerHTML=TT('Show more','Ցույց տալ ավելին')+' ('+fmt(hits.length-shown)+')'}
+document.getElementById('more').onclick=more;
+document.getElementById('list').onclick=e=>{const it=e.target.closest('.it');if(it)location.hash=it.dataset.id};
+function citeEn(r){return `Divan hay vimagrut'yan (Corpus Inscriptionum Armenicarum), vol. ${RO[r.v]}, p. ${r.p}, no. ${r.n}. CIAE record ${r.id}, ${BASE+r.id} (accessed ${META.accessed}).`}
+function citeHy(r){return `Դիվան հայ վիմագրության, պր. ${RO[r.v]}, էջ ${r.p}, № ${r.n}։ CIAE գրառում ${r.id}, ${BASE+r.id} (դիտվել է ${META.accessed_hy})։`}
+const ROWS=[['mon','Heading in the Divan','Վերնագիր Դիվանում'],['desc','Description','Նկարագրություն'],['lines','Lines','Տողեր'],['note','Note','Ծանոթագրություն'],['ref','Earlier editions','Նախորդ հրատարակություններ']];
+function showRec(id){const r=R.find(x=>x.id===id);const el=document.getElementById('rec');if(!r)return;
+ document.querySelectorAll('#list .it').forEach(x=>x.classList.toggle('on',x.dataset.id===id));
+ const tags=(r.st==='c'?'<span class="tag ok">'+TT('corrected','ուղղված')+(r.cf.length?': '+esc(r.cf.join(', ')):'')+'</span>':'<span class="tag">'+TT('machine reading','մեքենայական ընթերցում')+'</span>')
+  +(r.rv?'<span class="tag ok">'+TT('reviewed by the CIAE','ստուգված է CIAE-ի կողմից')+'</span>':'')
+  +(r.fl?'<span class="tag warn">'+TT('check brackets','ստուգել փակագծերը')+'</span>':'');
+ el.innerHTML=`<h2>${TT('Divan','Դիվան')}, ${RO[r.v]}, ${TT('p.','էջ')} ${esc(r.p)}, № ${esc(r.n)}</h2><div>${tags}</div>
+ <div class="tr arm" lang="hy">${esc(r.tr)}</div>
+ <dl>${ROWS.filter(([k])=>r[k]).map(([k,en,hy])=>`<dt>${TT(en,hy)}</dt><dd class="arm" lang="hy" style="white-space:pre-wrap">${esc(r[k])}</dd>`).join('')}
+ <dt>${TT('CIAE record','CIAE գրառում')}</dt><dd><a href="${BASE+r.id}" target="_blank" rel="noopener">${BASE+r.id}</a></dd></dl>
+ <div class="cite"><b>${TT('Cite','Հղում')}</b><span data-lang="en" id="ce">${esc(citeEn(r))}</span><span data-lang="hy" lang="hy" id="ch">${esc(citeHy(r))}</span><br>
+ <button type="button" id="cp">${TT('Copy citation','Պատճենել հղումը')}</button></div>
+ <p class="note">${TT('To correct this text, open the CIAE record and use its <b>Edit</b> button; the correction goes to the CIAE repository and reaches this page with the next update.','Տեքստն ուղղելու համար բացեք CIAE գրառումը և օգտագործեք նրա <b>Edit</b> կոճակը. ուղղումն ուղարկվում է CIAE պահոց և այս էջ կհասնի հաջորդ թարմացմամբ։')}</p>`;
+ document.getElementById('cp').onclick=function(){const t=AOE.lang()==='hy'?citeHy(r):citeEn(r);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{this.innerHTML=TT('Copied','Պատճենված է')},()=>{const s=getSelection(),rg=document.createRange();rg.selectNodeContents(document.getElementById(AOE.lang()==='hy'?'ch':'ce'));s.removeAllRanges();s.addRange(rg)})};
+ if(matchMedia('(max-width:760px)').matches)el.scrollIntoView({behavior:'smooth'})}
+['q','vol','fold','onlyc'].forEach(i=>document.getElementById(i).addEventListener(i==='q'?'input':'change',filter));
+window.addEventListener('hashchange',()=>showRec(decodeURIComponent(location.hash.slice(1))));
+filter();if(location.hash)showRec(decodeURIComponent(location.hash.slice(1)));
+</script>
+<script id="aoe-i18n-js">(function(){const H=document.documentElement,K="aoe-ui",AOE=window.AOE=window.AOE||{};
+const fill=()=>document.querySelectorAll("[data-fill]").forEach(e=>{const s=document.getElementById(e.dataset.fill);if(s&&e.innerHTML!==s.innerHTML)e.innerHTML=s.innerHTML});
+AOE.lang=()=>H.dataset.ui==="en"?"en":"hy";
+AOE.t=(en,hy)=>'<span data-lang="en">'+en+'</span><span data-lang="hy" lang="hy">'+hy+'</span>';
+AOE.s=(en,hy)=>AOE.lang()==="hy"?hy:en;
+AOE.set=l=>{l=l==="en"?"en":"hy";H.dataset.ui=l;H.lang=l;try{localStorage.setItem(K,l)}catch(e){}
+ document.querySelectorAll("[data-lang][hidden]").forEach(e=>e.removeAttribute("hidden"));
+ document.querySelectorAll(".lg button,[data-ui-l]").forEach(x=>x.setAttribute("aria-pressed",String((x.dataset.l||x.dataset.uiL)===l)));
+ document.querySelectorAll("[data-hy]").forEach(e=>{if(e.dataset.en===undefined)e.dataset.en=e.textContent;e.textContent=l==="hy"?e.dataset.hy:e.dataset.en});
+ [["title","hyTitle","enTitle"],["aria-label","hyAria","enAria"],["placeholder","hyPh","enPh"]].forEach(([a,h,n])=>document.querySelectorAll("[data-"+h.replace(/[A-Z]/g,m=>"-"+m.toLowerCase())+"]").forEach(e=>{if(e.dataset[n]===undefined)e.dataset[n]=e.getAttribute(a)||"";e.setAttribute(a,l==="hy"?e.dataset[h]:e.dataset[n])}));
+ fill();document.dispatchEvent(new CustomEvent("aoe-lang",{detail:l}))};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ui-l]");if(b)AOE.set(b.dataset.uiL)});
+AOE.set(AOE.lang());window.addEventListener("load",()=>{fill();setTimeout(fill,800)});})();</script>
+<script id="aoe-intro-js">(function(){const S=k=>{try{return localStorage.getItem(k)}catch(e){return null}},W=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+document.querySelectorAll('.aoe-intro').forEach(b=>{const k=b.dataset.k,op=document.querySelector('.aoe-intro-open[data-k="'+k+'"]');
+ const lang=l=>AOE.set(l);
+ b.querySelectorAll('.lg button').forEach(x=>x.onclick=()=>lang(x.dataset.l));lang(AOE.lang());
+ const K='aoe-intro2-'+k,show=(v,sv)=>{b.hidden=!v;if(op)op.hidden=v;if(sv!==false)W(K,v?'open':'closed')};
+ b.querySelector('.x').onclick=()=>show(false);if(op)op.onclick=()=>{show(true);lang(AOE.lang())};{const st=S(K),over=b.classList.contains('over'),small=matchMedia('(max-width:760px)').matches;if(k==='about')show(true,false);else if(over){if(small)show(false,false);else if(st===null){show(true,false);W(K,'seen')}else show(st==='open',false)}else show(st!=='closed',false);}});})();</script>
+</body>
+</html>

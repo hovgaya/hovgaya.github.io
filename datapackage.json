@@ -1,0 +1,3544 @@
+{
+ "profile": "data-package",
+ "name": "armenian-onomastic-ecology",
+ "title": "Armenian Onomastic Ecology (AOE) — datasets",
+ "description": "Open datasets of the Armenian Onomastic Ecology: anthroponyms, place-names (Chronotope) and monuments. Counts are as of the current records. Հայոց անվանաբանական էկոլոգիայի բաց տվյալաշարերը։",
+ "homepage": "https://hovgaya.github.io/",
+ "version": "2026-12-10",
+ "created": "2026-12-10T00:00:00Z",
+ "contributors": [
+  {
+   "title": "Gayane R. Hovhannisyan",
+   "role": "author",
+   "path": "https://orcid.org/0000-0002-3480-3755",
+   "email": "gayanehovhannisyan65@gmail.com"
+  }
+ ],
+ "licenses": [
+  {
+   "name": "per-resource",
+   "path": "https://hovgaya.github.io/LICENSES.md",
+   "title": "Each resource carries its own licence; see LICENSES.md"
+  }
+ ],
+ "keywords": [
+  "onomastics",
+  "Armenian names",
+  "toponymy",
+  "diaspora",
+  "cultural heritage",
+  "gazetteer"
+ ],
+ "resources": [
+  {
+   "name": "s01_worked_examples",
+   "path": "data/S01_worked_examples.csv",
+   "title": "Worked-example transformations — 22 rows = 21 independent transformations: H8 and H9 are the same Apcar transformation measured against two templates, counted once",
+   "description": "Մշակված օրինակների փոխակերպումներ — 22 տող = 21 անկախ փոխակերպում. H8-ը և H9-ը Ափքարի նույն փոխակերպումն են՝ չափված երկու կաղապարի նկատմամբ և հաշվված մեկ անգամ",
+   "bytes": 5090,
+   "aoe_dataset": "S1",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "example_id",
+      "type": "string"
+     },
+     {
+      "name": "source_form",
+      "type": "string"
+     },
+     {
+      "name": "target_form",
+      "type": "string"
+     },
+     {
+      "name": "segments",
+      "type": "string"
+     },
+     {
+      "name": "environment",
+      "type": "string"
+     },
+     {
+      "name": "pole",
+      "type": "string"
+     },
+     {
+      "name": "agent",
+      "type": "string"
+     },
+     {
+      "name": "assertion_status",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 22
+  },
+  {
+   "name": "s07-s09_eap1721_persons",
+   "path": "data/S07-S09_eap1721_persons.csv",
+   "title": "EAP1721 bilingual gravestones, Calcutta and Bombay, 1799–1965 — Persons: segment coding",
+   "description": "EAP1721 երկլեզու տապանաքարեր, Կալկաթա և Բոմբեյ, 1799–1965 — Անձինք. բաղադրիչների կոդավորում",
+   "bytes": 25291,
+   "aoe_dataset": "S7–S9",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "person_id",
+      "type": "string",
+      "description": "Stable person identifier",
+      "description_hy": "Անձի կայուն նույնացուցիչ"
+     },
+     {
+      "name": "stone_id",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year (normalized)",
+      "description_hy": "Տարի (միասնականացված)"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "name_armenian",
+      "type": "string",
+      "description": "Name in Armenian script",
+      "description_hy": "Անունը հայերեն գրով"
+     },
+     {
+      "name": "name_romanized",
+      "type": "string"
+     },
+     {
+      "name": "name_english",
+      "type": "string"
+     },
+     {
+      "name": "template_armenian",
+      "type": "string"
+     },
+     {
+      "name": "template_english",
+      "type": "string"
+     },
+     {
+      "name": "operations",
+      "type": "string",
+      "description": "Modification operations by segment (SEGMENT:operation | …)",
+      "description_hy": "Փոփոխության գործողություններ՝ ըստ բաղադրիչի"
+     },
+     {
+      "name": "lineage_armenian",
+      "type": "boolean"
+     },
+     {
+      "name": "lineage_english",
+      "type": "boolean"
+     },
+     {
+      "name": "excluded_from_comparison",
+      "type": "string"
+     },
+     {
+      "name": "origin",
+      "type": "string"
+     },
+     {
+      "name": "period",
+      "type": "string"
+     },
+     {
+      "name": "probate_link",
+      "type": "string"
+     },
+     {
+      "name": "segments_armenian",
+      "type": "string"
+     },
+     {
+      "name": "segments_english",
+      "type": "string"
+     },
+     {
+      "name": "base_substitution",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 55
+  },
+  {
+   "name": "s07-s09_eap1721_stones",
+   "path": "data/S07-S09_eap1721_stones.csv",
+   "title": "EAP1721 bilingual gravestones, Calcutta and Bombay, 1799–1965 — Stones: transcriptions and dates",
+   "description": "EAP1721 երկլեզու տապանաքարեր, Կալկաթա և Բոմբեյ, 1799–1965 — Քարեր. վերծանություններ և թվականներ",
+   "bytes": 34077,
+   "aoe_dataset": "S7–S9",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "stone_id",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "text_english",
+      "type": "string"
+     },
+     {
+      "name": "text_armenian",
+      "type": "string"
+     },
+     {
+      "name": "title_english",
+      "type": "string"
+     },
+     {
+      "name": "title_armenian",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 47
+  },
+  {
+   "name": "s10_artsakhepic_names",
+   "path": "data/S10_artsakhepic_names.csv",
+   "title": "ArtsakhEpiC inscriptions, 1211–1728",
+   "description": "ArtsakhEpiC արձանագրություններ, 1211–1728",
+   "bytes": 6991,
+   "aoe_dataset": "S10",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "inscription_id",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "monument",
+      "type": "string"
+     },
+     {
+      "name": "item_no",
+      "type": "integer"
+     },
+     {
+      "name": "diplomatic_form",
+      "type": "string"
+     },
+     {
+      "name": "element",
+      "type": "string"
+     },
+     {
+      "name": "etymology_note",
+      "type": "string"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "lemma",
+      "type": "string"
+     },
+     {
+      "name": "naming_template",
+      "type": "string"
+     },
+     {
+      "name": "role_in_text",
+      "type": "string"
+     },
+     {
+      "name": "segments",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 47
+  },
+  {
+   "name": "s11-s12_eap1721_segment_measures",
+   "path": "data/S11-S12_eap1721_segment_measures.csv",
+   "title": "EAP1721 bilingual gravestones, Calcutta and Bombay, 1799–1965 — Persons: segment measures (join on person_id)",
+   "description": "EAP1721 երկլեզու տապանաքարեր, Կալկաթա և Բոմբեյ, 1799–1965 — Անձինք. բաղադրիչների չափումներ (միացնել person_id-ով)",
+   "bytes": 3066,
+   "aoe_dataset": "S11–S12",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "person_id",
+      "type": "string",
+      "description": "Stable person identifier",
+      "description_hy": "Անձի կայուն նույնացուցիչ"
+     },
+     {
+      "name": "weighted_distance_dw",
+      "type": "number"
+     },
+     {
+      "name": "normalized_levenshtein_nlev",
+      "type": "number"
+     },
+     {
+      "name": "jaro_winkler",
+      "type": "number"
+     },
+     {
+      "name": "retention_form_armenian",
+      "type": "number"
+     },
+     {
+      "name": "retention_function_armenian",
+      "type": "number"
+     },
+     {
+      "name": "retention_form_english",
+      "type": "number"
+     },
+     {
+      "name": "retention_function_english",
+      "type": "number"
+     }
+    ]
+   },
+   "aoe_records": 55
+  },
+  {
+   "name": "d01-d05_places_of_origin",
+   "path": "data/D01-D05_places_of_origin.csv",
+   "title": "Armenian Immigration Project, North America to 1939 — Places of origin (aggregates)",
+   "description": "Հայկական ներգաղթի նախագիծ, Հյուսիսային Ամերիկա, մինչև 1939 — Ելակետեր (ամփոփումներ)",
+   "bytes": 7334,
+   "aoe_dataset": "D1–D5",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "place_of_origin",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "entries",
+      "type": "integer",
+      "description": "Number of entries",
+      "description_hy": "Գրառումների թիվը"
+     },
+     {
+      "name": "top_surnames",
+      "type": "string"
+     },
+     {
+      "name": "top_destinations",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 37
+  },
+  {
+   "name": "d01-d05_destinations",
+   "path": "data/D01-D05_destinations.csv",
+   "title": "Armenian Immigration Project, North America to 1939 — Destinations (aggregates)",
+   "description": "Հայկական ներգաղթի նախագիծ, Հյուսիսային Ամերիկա, մինչև 1939 — Նպատակակետեր (ամփոփումներ)",
+   "bytes": 3910,
+   "aoe_dataset": "D1–D5",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "destination",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "entries",
+      "type": "integer",
+      "description": "Number of entries",
+      "description_hy": "Գրառումների թիվը"
+     },
+     {
+      "name": "top_origins",
+      "type": "string"
+     },
+     {
+      "name": "first_year",
+      "type": "integer"
+     },
+     {
+      "name": "last_year",
+      "type": "integer"
+     }
+    ]
+   },
+   "aoe_records": 33
+  },
+  {
+   "name": "d01-d05_origin_destination_flows",
+   "path": "data/D01-D05_origin_destination_flows.csv",
+   "title": "Armenian Immigration Project, North America to 1939 — Origin–destination flows",
+   "description": "Հայկական ներգաղթի նախագիծ, Հյուսիսային Ամերիկա, մինչև 1939 — Ելակետ–նպատակակետ հոսքեր",
+   "bytes": 1643,
+   "aoe_dataset": "D1–D5",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "place_of_origin",
+      "type": "string"
+     },
+     {
+      "name": "destination",
+      "type": "string"
+     },
+     {
+      "name": "entries",
+      "type": "integer",
+      "description": "Number of entries",
+      "description_hy": "Գրառումների թիվը"
+     }
+    ]
+   },
+   "aoe_records": 70
+  },
+  {
+   "name": "us2000_armenian_surname_candidates",
+   "path": "data/us2000_armenian_surname_candidates.csv",
+   "title": "2000 US Census surnames scored for Armenian origin",
+   "description": "ԱՄՆ 2000 թ. մարդահամարի ազգանունները՝ գնահատված ըստ հայկական ծագման",
+   "bytes": 68808,
+   "aoe_dataset": "D6",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "surname",
+      "type": "string"
+     },
+     {
+      "name": "score",
+      "type": "number"
+     },
+     {
+      "name": "tier",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "stem",
+      "type": "string"
+     },
+     {
+      "name": "count_us_2000",
+      "type": "integer"
+     },
+     {
+      "name": "rank_us_2000",
+      "type": "integer"
+     },
+     {
+      "name": "pctwhite",
+      "type": "number"
+     },
+     {
+      "name": "pctapi",
+      "type": "string"
+     },
+     {
+      "name": "pcthispanic",
+      "type": "string"
+     },
+     {
+      "name": "verified",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 801
+  },
+  {
+   "name": "d09_surname_operations",
+   "path": "data/D09_surname_operations.csv",
+   "title": "Modification operations in the immigration records — Surname operations (aggregates)",
+   "description": "Փոփոխության գործողությունները ներգաղթի գրառումներում — Ազգանվան գործողություններ (ամփոփումներ)",
+   "bytes": 3674,
+   "aoe_dataset": "D9",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "segment",
+      "type": "string"
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Modification operation (AOE typology)",
+      "description_hy": "Փոփոխության գործողություն (AOE տիպաբանություն)"
+     },
+     {
+      "name": "entries",
+      "type": "integer",
+      "description": "Number of entries",
+      "description_hy": "Գրառումների թիվը"
+     },
+     {
+      "name": "percent",
+      "type": "number",
+      "description": "Share, %",
+      "description_hy": "Բաժին, %"
+     },
+     {
+      "name": "examples",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 26
+  },
+  {
+   "name": "d09_given_name_types",
+   "path": "data/D09_given_name_types.csv",
+   "title": "Modification operations in the immigration records — Given-name types (aggregates)",
+   "description": "Փոփոխության գործողությունները ներգաղթի գրառումներում — Անձնանվան տիպեր (ամփոփումներ)",
+   "bytes": 278,
+   "aoe_dataset": "D9",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "given_name_type",
+      "type": "string"
+     },
+     {
+      "name": "entries",
+      "type": "integer",
+      "description": "Number of entries",
+      "description_hy": "Գրառումների թիվը"
+     },
+     {
+      "name": "percent",
+      "type": "number",
+      "description": "Share, %",
+      "description_hy": "Բաժին, %"
+     }
+    ]
+   },
+   "aoe_records": 5
+  },
+  {
+   "name": "aoe_modification_types",
+   "path": "data/aoe_modification_types.zip",
+   "title": "Modification operations in the immigration records — Full tables and report",
+   "description": "Փոփոխության գործողությունները ներգաղթի գրառումներում — Ամբողջական աղյուսակներ և զեկույց",
+   "bytes": 20408,
+   "aoe_dataset": "D9",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "zip",
+   "mediatype": "application/zip",
+   "aoe_records": ""
+  },
+  {
+   "name": "d14_gbnames_screening",
+   "path": "data/D14_gbnames_screening.csv",
+   "title": "Armenian names screened against GBNames (Great Britain)",
+   "description": "Հայոց անունների ստուգումը GBNames-ի (Մեծ Բրիտանիա) համեմատ",
+   "bytes": 6623,
+   "aoe_dataset": "D14",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Record identifier",
+      "description_hy": "Գրառման նույնացուցիչ"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "citation",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "licence",
+      "type": "string"
+     },
+     {
+      "name": "place_label",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "period",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "persons",
+      "type": "integer"
+     },
+     {
+      "name": "armenian",
+      "type": "integer"
+     },
+     {
+      "name": "share",
+      "type": "integer"
+     },
+     {
+      "name": "categories",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "variants",
+      "type": "string"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Source citations",
+      "description_hy": "Աղբյուրների հղումներ"
+     }
+    ]
+   },
+   "aoe_records": 1
+  },
+  {
+   "name": "chronotope_names",
+   "path": "data/chronotope_names.csv",
+   "title": "Chronotope, 3026 BC – AD 2026 — Dated place-names",
+   "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Թվագրված տեղանուններ",
+   "bytes": 788298,
+   "aoe_dataset": "D16",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "form",
+      "type": "string",
+      "description": "Name form as attested",
+      "description_hy": "Անվան վկայված ձևը"
+     },
+     {
+      "name": "rom",
+      "type": "string",
+      "description": "Romanization",
+      "description_hy": "Լատինատառ տառադարձություն"
+     },
+     {
+      "name": "lang",
+      "type": "string",
+      "description": "Language of the form",
+      "description_hy": "Ձևի լեզուն"
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "Start year (negative = BC)",
+      "description_hy": "Սկզբի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "End year (negative = BC)",
+      "description_hy": "Վերջի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "prec",
+      "type": "string"
+     },
+     {
+      "name": "layer",
+      "type": "string"
+     },
+     {
+      "name": "src",
+      "type": "string"
+     },
+     {
+      "name": "uri",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 2925
+  },
+  {
+   "name": "chronotope",
+   "path": "data/chronotope.json",
+   "title": "Chronotope, 3026 BC – AD 2026 — Chronotope records, compact JSON as used by the map",
+   "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Քրոնոտոպի գրառումներ՝ քարտեզի կոմպակտ JSON",
+   "bytes": 602118,
+   "aoe_dataset": "D16",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "aoe_records": ""
+  },
+  {
+   "name": "d16_chronotope_states",
+   "path": "data/D16_chronotope_states.geojson",
+   "title": "Chronotope, 3026 BC – AD 2026 — States layer (polygons by period)",
+   "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Պետությունների շերտ (բազմանկյուններ՝ ըստ ժամանակաշրջանի)",
+   "bytes": 1588806,
+   "aoe_dataset": "D16",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "geojson",
+   "mediatype": "application/geo+json",
+   "encoding": "utf-8",
+   "aoe_records": 1059
+  },
+  {
+   "name": "chronotope_excluded_non_armenian_forms",
+   "path": "data/chronotope_excluded_non_armenian_forms.csv",
+   "title": "Chronotope, 3026 BC – AD 2026 — Excluded: non-Armenian forms",
+   "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Դուրս թողնված. ոչ հայերեն ձևեր",
+   "bytes": 470308,
+   "aoe_dataset": "D16",
+   "aoe_status": "excluded-records",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "form",
+      "type": "string",
+      "description": "Name form as attested",
+      "description_hy": "Անվան վկայված ձևը"
+     },
+     {
+      "name": "rom",
+      "type": "string",
+      "description": "Romanization",
+      "description_hy": "Լատինատառ տառադարձություն"
+     },
+     {
+      "name": "lang",
+      "type": "string",
+      "description": "Language of the form",
+      "description_hy": "Ձևի լեզուն"
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "Start year (negative = BC)",
+      "description_hy": "Սկզբի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "End year (negative = BC)",
+      "description_hy": "Վերջի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "prec",
+      "type": "string"
+     },
+     {
+      "name": "layer",
+      "type": "string"
+     },
+     {
+      "name": "src",
+      "type": "string"
+     },
+     {
+      "name": "uri",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 1773
+  },
+  {
+   "name": "chronotope_excluded_outside_armenia",
+   "path": "data/chronotope_excluded_outside_armenia.csv",
+   "title": "Chronotope, 3026 BC – AD 2026 — Excluded: outside historical Armenia",
+   "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Դուրս թողնված. պատմական Հայաստանից դուրս",
+   "bytes": 39521,
+   "aoe_dataset": "D16",
+   "aoe_status": "excluded-records",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "form",
+      "type": "string",
+      "description": "Name form as attested",
+      "description_hy": "Անվան վկայված ձևը"
+     },
+     {
+      "name": "rom",
+      "type": "string",
+      "description": "Romanization",
+      "description_hy": "Լատինատառ տառադարձություն"
+     },
+     {
+      "name": "lang",
+      "type": "string",
+      "description": "Language of the form",
+      "description_hy": "Ձևի լեզուն"
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "Start year (negative = BC)",
+      "description_hy": "Սկզբի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "End year (negative = BC)",
+      "description_hy": "Վերջի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "prec",
+      "type": "string"
+     },
+     {
+      "name": "layer",
+      "type": "string"
+     },
+     {
+      "name": "src",
+      "type": "string"
+     },
+     {
+      "name": "uri",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "excluded_because",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 104
+  },
+  {
+   "name": "chronotope_excluded_not_placenames",
+   "path": "data/chronotope_excluded_not_placenames.csv",
+   "title": "Chronotope, 3026 BC – AD 2026 — Excluded: not place-names",
+   "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Դուրս թողնված. տեղանուն չեն",
+   "bytes": 7624,
+   "aoe_dataset": "D16",
+   "aoe_status": "excluded-records",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "form",
+      "type": "string",
+      "description": "Name form as attested",
+      "description_hy": "Անվան վկայված ձևը"
+     },
+     {
+      "name": "rom",
+      "type": "string",
+      "description": "Romanization",
+      "description_hy": "Լատինատառ տառադարձություն"
+     },
+     {
+      "name": "lang",
+      "type": "string",
+      "description": "Language of the form",
+      "description_hy": "Ձևի լեզուն"
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "Start year (negative = BC)",
+      "description_hy": "Սկզբի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "End year (negative = BC)",
+      "description_hy": "Վերջի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "prec",
+      "type": "string"
+     },
+     {
+      "name": "layer",
+      "type": "string"
+     },
+     {
+      "name": "src",
+      "type": "string"
+     },
+     {
+      "name": "uri",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "excluded_because",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 23
+  },
+  {
+   "name": "aoe_whole_form_change",
+   "path": "data/aoe_whole_form_change.zip",
+   "title": "Whole-form replacement in the immigration records",
+   "description": "Ամբողջ ձևի փոխարինումը ներգաղթի գրառումներում",
+   "bytes": 13014,
+   "aoe_dataset": "D18",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "zip",
+   "mediatype": "application/zip",
+   "aoe_records": ""
+  },
+  {
+   "name": "d20_wikidata_armenian_names",
+   "path": "data/D20_wikidata_armenian_names.csv",
+   "title": "Armenian names in Wikidata and English Wikipedia",
+   "description": "Հայոց անունները Վիքիտվյալներում և անգլերեն Վիքիպեդիայում",
+   "bytes": 4265120,
+   "aoe_dataset": "D20",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Stable AOE record identifier",
+      "description_hy": "AOE գրառման կայուն նույնացուցիչ"
+     },
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "wikipedia_en",
+      "type": "string"
+     },
+     {
+      "name": "name_armenian",
+      "type": "string",
+      "description": "Name in Armenian script",
+      "description_hy": "Անունը հայերեն գրով"
+     },
+     {
+      "name": "name_abroad",
+      "type": "string"
+     },
+     {
+      "name": "name_russian",
+      "type": "string"
+     },
+     {
+      "name": "sex",
+      "type": "string"
+     },
+     {
+      "name": "birth_year",
+      "type": "integer"
+     },
+     {
+      "name": "death_year",
+      "type": "integer"
+     },
+     {
+      "name": "birthplace",
+      "type": "string"
+     },
+     {
+      "name": "birth_lat",
+      "type": "number"
+     },
+     {
+      "name": "birth_lon",
+      "type": "number"
+     },
+     {
+      "name": "birth_country",
+      "type": "string"
+     },
+     {
+      "name": "birth_environment",
+      "type": "string"
+     },
+     {
+      "name": "deathplace",
+      "type": "string"
+     },
+     {
+      "name": "death_lat",
+      "type": "number"
+     },
+     {
+      "name": "death_lon",
+      "type": "number"
+     },
+     {
+      "name": "death_country",
+      "type": "string"
+     },
+     {
+      "name": "diaspora_status",
+      "type": "string"
+     },
+     {
+      "name": "citizenship",
+      "type": "string"
+     },
+     {
+      "name": "occupation",
+      "type": "string"
+     },
+     {
+      "name": "surname_armenian",
+      "type": "string"
+     },
+     {
+      "name": "surname_abroad",
+      "type": "string"
+     },
+     {
+      "name": "surname_basis",
+      "type": "string"
+     },
+     {
+      "name": "PREFIX",
+      "type": "string"
+     },
+     {
+      "name": "BASE",
+      "type": "string"
+     },
+     {
+      "name": "base_type",
+      "type": "string"
+     },
+     {
+      "name": "base_armenian",
+      "type": "string"
+     },
+     {
+      "name": "base_gloss",
+      "type": "string"
+     },
+     {
+      "name": "LIN",
+      "type": "string"
+     },
+     {
+      "name": "ending_class",
+      "type": "string"
+     },
+     {
+      "name": "spelling_features",
+      "type": "string"
+     },
+     {
+      "name": "base_operation",
+      "type": "string"
+     },
+     {
+      "name": "lin_operation",
+      "type": "string"
+     },
+     {
+      "name": "base_similarity",
+      "type": "number"
+     },
+     {
+      "name": "given_names",
+      "type": "string"
+     },
+     {
+      "name": "inclusion_route",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_categories",
+      "type": "string"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 5581
+  },
+  {
+   "name": "d21_stanislawow_registers_names",
+   "path": "data/D21_stanislawow_registers_names.csv",
+   "title": "Stanisławów registers, 1703–1834 — Person mentions in the registers (5,089 of the 5,164 attestations; the other 75 are the 1739 census, in D22 stratum S2)",
+   "description": "Ստանիսլավովի մատյաններ, 1703–1834 — Անձանց հիշատակումները մատյաններում (5164 վկայությունից 5089-ը. մնացած 75-ը 1739 թ. մարդահամարից են՝ D22, S2 շերտ)",
+   "bytes": 2744966,
+   "aoe_dataset": "D21",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Stable AOE record identifier",
+      "description_hy": "AOE գրառման կայուն նույնացուցիչ"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "register",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year (normalized)",
+      "description_hy": "Տարի (միասնականացված)"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "sex",
+      "type": "string"
+     },
+     {
+      "name": "diplomatic_form",
+      "type": "string"
+     },
+     {
+      "name": "restored_form",
+      "type": "string"
+     },
+     {
+      "name": "nominative_restoration",
+      "type": "string"
+     },
+     {
+      "name": "string",
+      "type": "string"
+     },
+     {
+      "name": "GIVEN",
+      "type": "string"
+     },
+     {
+      "name": "given_armenian",
+      "type": "string"
+     },
+     {
+      "name": "given_origin",
+      "type": "string"
+     },
+     {
+      "name": "given_alias",
+      "type": "string"
+     },
+     {
+      "name": "ECC",
+      "type": "string"
+     },
+     {
+      "name": "BASE",
+      "type": "string"
+     },
+     {
+      "name": "base_origin",
+      "type": "string"
+     },
+     {
+      "name": "base_armenian",
+      "type": "string"
+     },
+     {
+      "name": "suffix",
+      "type": "string"
+     },
+     {
+      "name": "suffix_segment",
+      "type": "string"
+     },
+     {
+      "name": "gender_marker",
+      "type": "string"
+     },
+     {
+      "name": "byname",
+      "type": "string"
+     },
+     {
+      "name": "byname_type",
+      "type": "string"
+     },
+     {
+      "name": "predicate",
+      "type": "string"
+     },
+     {
+      "name": "surname_inferred",
+      "type": "string"
+     },
+     {
+      "name": "origin_recorded",
+      "type": "string"
+     },
+     {
+      "name": "origin_place",
+      "type": "string"
+     },
+     {
+      "name": "origin_modern",
+      "type": "string"
+     },
+     {
+      "name": "armenian_script",
+      "type": "string"
+     },
+     {
+      "name": "alt_forms",
+      "type": "string"
+     },
+     {
+      "name": "office",
+      "type": "string"
+     },
+     {
+      "name": "lineage",
+      "type": "string"
+     },
+     {
+      "name": "operations",
+      "type": "string",
+      "description": "Modification operations by segment (SEGMENT:operation | …)",
+      "description_hy": "Փոփոխության գործողություններ՝ ըստ բաղադրիչի"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 5089
+  },
+  {
+   "name": "d21_stanislawow_strings",
+   "path": "data/D21_stanislawow_strings.csv",
+   "title": "Stanisławów registers, 1703–1834 — Name strings (all 5,164 attestations, registers and 1739 census)",
+   "description": "Ստանիսլավովի մատյաններ, 1703–1834 — Անվանաշարեր (բոլոր 5164 վկայությունները՝ մատյաններ և 1739 թ. մարդահամար)",
+   "bytes": 459248,
+   "aoe_dataset": "D21",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "string_id",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "string",
+      "type": "string"
+     },
+     {
+      "name": "variants",
+      "type": "string"
+     },
+     {
+      "name": "mentions",
+      "type": "integer"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Source citations",
+      "description_hy": "Աղբյուրների հղումներ"
+     },
+     {
+      "name": "first_year",
+      "type": "integer"
+     },
+     {
+      "name": "last_year",
+      "type": "integer"
+     },
+     {
+      "name": "roles",
+      "type": "string"
+     },
+     {
+      "name": "armenian_script",
+      "type": "string"
+     },
+     {
+      "name": "GIVEN",
+      "type": "string"
+     },
+     {
+      "name": "BASE",
+      "type": "string"
+     },
+     {
+      "name": "suffix",
+      "type": "string"
+     },
+     {
+      "name": "operations",
+      "type": "string",
+      "description": "Modification operations by segment (SEGMENT:operation | …)",
+      "description_hy": "Փոփոխության գործողություններ՝ ըստ բաղադրիչի"
+     },
+     {
+      "name": "record_ids",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 2456
+  },
+  {
+   "name": "d21_kirorenki_armenian_polish_pairs",
+   "path": "data/D21_kirorenki_armenian_polish_pairs.csv",
+   "title": "Stanisławów registers, 1703–1834 — Armenian–Polish pairs in the marriage contracts",
+   "description": "Ստանիսլավովի մատյաններ, 1703–1834 — Հայերեն–լեհերեն զույգեր ամուսնական պայմանագրերում",
+   "bytes": 33782,
+   "aoe_dataset": "D21",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "armenian_form",
+      "type": "string"
+     },
+     {
+      "name": "armenian_suffix",
+      "type": "string"
+     },
+     {
+      "name": "polish_form",
+      "type": "string"
+     },
+     {
+      "name": "polish_suffix",
+      "type": "string"
+     },
+     {
+      "name": "contracts",
+      "type": "integer"
+     },
+     {
+      "name": "first_contract",
+      "type": "integer"
+     },
+     {
+      "name": "year_hint",
+      "type": "integer"
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Modification operation (AOE typology)",
+      "description_hy": "Փոփոխության գործողություն (AOE տիպաբանություն)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 93
+  },
+  {
+   "name": "d22_galicia_podolia_names",
+   "path": "data/D22_galicia_podolia_names.csv",
+   "title": "Galicia and Podolia, 1564–1882 — Person records",
+   "description": "Գալիցիա և Պոդոլիա, 1564–1882 — Անձանց գրառումներ",
+   "bytes": 645603,
+   "aoe_dataset": "D22",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Stable AOE record identifier",
+      "description_hy": "AOE գրառման կայուն նույնացուցիչ"
+     },
+     {
+      "name": "stratum",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "place_modern",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year (normalized)",
+      "description_hy": "Տարի (միասնականացված)"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "sex",
+      "type": "string"
+     },
+     {
+      "name": "diplomatic_form",
+      "type": "string"
+     },
+     {
+      "name": "GIVEN",
+      "type": "string"
+     },
+     {
+      "name": "given_origin",
+      "type": "string"
+     },
+     {
+      "name": "given_armenian",
+      "type": "string"
+     },
+     {
+      "name": "ECC",
+      "type": "string"
+     },
+     {
+      "name": "RANK_office",
+      "type": "string"
+     },
+     {
+      "name": "BASE",
+      "type": "string"
+     },
+     {
+      "name": "base_origin",
+      "type": "string"
+     },
+     {
+      "name": "base_armenian",
+      "type": "string"
+     },
+     {
+      "name": "suffix",
+      "type": "string"
+     },
+     {
+      "name": "suffix_segment",
+      "type": "string"
+     },
+     {
+      "name": "gender_marker",
+      "type": "string"
+     },
+     {
+      "name": "byname",
+      "type": "string"
+     },
+     {
+      "name": "byname_type",
+      "type": "string"
+     },
+     {
+      "name": "alt_forms",
+      "type": "string"
+     },
+     {
+      "name": "naming_template",
+      "type": "string"
+     },
+     {
+      "name": "operations",
+      "type": "string",
+      "description": "Modification operations by segment (SEGMENT:operation | …)",
+      "description_hy": "Փոփոխության գործողություններ՝ ըստ բաղադրիչի"
+     },
+     {
+      "name": "rite",
+      "type": "string"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 1731
+  },
+  {
+   "name": "d22_galicia_podolia_variants",
+   "path": "data/D22_galicia_podolia_variants.csv",
+   "title": "Galicia and Podolia, 1564–1882 — Variant pairs",
+   "description": "Գալիցիա և Պոդոլիա, 1564–1882 — Տարբերակների զույգեր",
+   "bytes": 13764,
+   "aoe_dataset": "D22",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "form_a",
+      "type": "string"
+     },
+     {
+      "name": "form_b",
+      "type": "string"
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Modification operation (AOE typology)",
+      "description_hy": "Փոփոխության գործողություն (AOE տիպաբանություն)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 72
+  },
+  {
+   "name": "d23_arathoon_thread",
+   "path": "data/D23_arathoon_thread.csv",
+   "title": "The Arathoon thread",
+   "description": "Արաթունի թելը",
+   "bytes": 5300,
+   "aoe_dataset": "D23",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "node_id",
+      "type": "string"
+     },
+     {
+      "name": "order",
+      "type": "integer"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "coord_precision",
+      "type": "string",
+      "description": "Precision of the coordinates",
+      "description_hy": "Կոորդինատների ճշտությունը"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "person_or_record",
+      "type": "string"
+     },
+     {
+      "name": "recorded_form",
+      "type": "string"
+     },
+     {
+      "name": "armenian_form",
+      "type": "string"
+     },
+     {
+      "name": "segment_reading",
+      "type": "string"
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Modification operation (AOE typology)",
+      "description_hy": "Փոփոխության գործողություն (AOE տիպաբանություն)"
+     },
+     {
+      "name": "agent",
+      "type": "string"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 11
+  },
+  {
+   "name": "d24_artsakh_monuments",
+   "path": "data/D24_artsakh_monuments.csv",
+   "title": "Monuments of Artsakh: official list and Center list",
+   "description": "Արցախի հուշարձաններ. պետական ցուցակ և Կենտրոնի ցուցակ",
+   "bytes": 489329,
+   "aoe_dataset": "D24",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "monument_id",
+      "type": "string",
+      "description": "Monument identifier (source list number)",
+      "description_hy": "Հուշարձանի նույնացուցիչ (աղբյուրի ցուցակի համար)"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "settlement",
+      "type": "string"
+     },
+     {
+      "name": "district",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "location_precision",
+      "type": "string",
+      "description": "Precision of the coordinates",
+      "description_hy": "Կոորդինատների ճշտությունը"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "photos",
+      "type": "integer"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 3004
+  },
+  {
+   "name": "d24_artsakh_monuments_other_cultures",
+   "path": "data/D24_artsakh_monuments_other_cultures.csv",
+   "title": "Monuments of Artsakh: official list and Center list — Monuments of other cultures (kept apart)",
+   "description": "Արցախի հուշարձաններ. պետական ցուցակ և Կենտրոնի ցուցակ — Այլ մշակույթների հուշարձաններ (առանձին)",
+   "bytes": 2197,
+   "aoe_dataset": "D24",
+   "aoe_status": "excluded-records",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "monument_id",
+      "type": "string",
+      "description": "Monument identifier (source list number)",
+      "description_hy": "Հուշարձանի նույնացուցիչ (աղբյուրի ցուցակի համար)"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "settlement",
+      "type": "string"
+     },
+     {
+      "name": "district",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "location_precision",
+      "type": "string",
+      "description": "Precision of the coordinates",
+      "description_hy": "Կոորդինատների ճշտությունը"
+     },
+     {
+      "name": "photos",
+      "type": "integer"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 10
+  },
+  {
+   "name": "d25_vishaps",
+   "path": "data/D25_vishaps.csv",
+   "title": "Vishaps (dragon stones) of the Republic of Armenia",
+   "description": "Հայաստանի Հանրապետության վիշապաքարեր",
+   "bytes": 28762,
+   "aoe_dataset": "D25",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "monument_id",
+      "type": "string",
+      "description": "Monument identifier (source list number)",
+      "description_hy": "Հուշարձանի նույնացուցիչ (աղբյուրի ցուցակի համար)"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "settlement",
+      "type": "string"
+     },
+     {
+      "name": "region",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "location_precision",
+      "type": "string",
+      "description": "Precision of the coordinates",
+      "description_hy": "Կոորդինատների ճշտությունը"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "photos",
+      "type": "integer"
+     },
+     {
+      "name": "photo_files",
+      "type": "string"
+     },
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 49
+  },
+  {
+   "name": "d26_armenian_monuments_abroad",
+   "path": "data/D26_armenian_monuments_abroad.csv",
+   "title": "Armenian monuments abroad (Wikidata)",
+   "description": "Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ)",
+   "bytes": 28599,
+   "aoe_dataset": "D26",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "region",
+      "type": "string"
+     },
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "name_en",
+      "type": "string",
+      "description": "Name in English",
+      "description_hy": "Անվանումը անգլերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country",
+      "description_hy": "Երկիր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "photos",
+      "type": "integer"
+     },
+     {
+      "name": "photo_files",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_en",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_hy",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 51
+  },
+  {
+   "name": "d26_adopted_or_shared_buildings",
+   "path": "data/D26_adopted_or_shared_buildings.csv",
+   "title": "Armenian monuments abroad (Wikidata) — Adopted or shared buildings (kept apart)",
+   "description": "Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ) — Յուրացված կամ համատեղ շենքեր (առանձին)",
+   "bytes": 2528,
+   "aoe_dataset": "D26",
+   "aoe_status": "excluded-records",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "name_en",
+      "type": "string",
+      "description": "Name in English",
+      "description_hy": "Անվանումը անգլերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country",
+      "description_hy": "Երկիր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_en",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 11
+  },
+  {
+   "name": "d26_reserve",
+   "path": "data/D26_reserve.csv",
+   "title": "Armenian monuments abroad (Wikidata) — Reserve list (not on the map)",
+   "description": "Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ) — Պահուստային ցուցակ (քարտեզում չէ)",
+   "bytes": 157675,
+   "aoe_dataset": "D26",
+   "aoe_status": "working",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "name_en",
+      "type": "string",
+      "description": "Name in English",
+      "description_hy": "Անվանումը անգլերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country",
+      "description_hy": "Երկիր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "photos",
+      "type": "integer"
+     },
+     {
+      "name": "photo_files",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_en",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_hy",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 313
+  },
+  {
+   "name": "d26_review",
+   "path": "data/D26_review.csv",
+   "title": "Armenian monuments abroad (Wikidata) — Under review (not on the map)",
+   "description": "Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ) — Ստուգման փուլում (քարտեզում չէ)",
+   "bytes": 2966,
+   "aoe_dataset": "D26",
+   "aoe_status": "working",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "name_en",
+      "type": "string",
+      "description": "Name in English",
+      "description_hy": "Անվանումը անգլերեն"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country",
+      "description_hy": "Երկիր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     },
+     {
+      "name": "wikipedia_en",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 12
+  },
+  {
+   "name": "d27_armenian_monuments_of_the_world",
+   "path": "data/D27_armenian_monuments_of_the_world.csv",
+   "title": "Armenian Monuments of the World, 4 vols (Yerevan, 2011–2013)",
+   "description": "Armenian Monuments of the World, 4 հատոր (Երևան, 2011–2013)",
+   "bytes": 261642,
+   "aoe_dataset": "D27",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/monuments.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Record identifier",
+      "description_hy": "Գրառման նույնացուցիչ"
+     },
+     {
+      "name": "volume",
+      "type": "integer"
+     },
+     {
+      "name": "page",
+      "type": "integer"
+     },
+     {
+      "name": "year_of_volume",
+      "type": "integer"
+     },
+     {
+      "name": "country_in_book",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City",
+      "description_hy": "Քաղաք"
+     },
+     {
+      "name": "city_hy",
+      "type": "string"
+     },
+     {
+      "name": "title_en",
+      "type": "string"
+     },
+     {
+      "name": "site",
+      "type": "string"
+     },
+     {
+      "name": "material",
+      "type": "string"
+     },
+     {
+      "name": "authors",
+      "type": "string"
+     },
+     {
+      "name": "initiative",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "latitude",
+      "type": "number"
+     },
+     {
+      "name": "longitude",
+      "type": "number"
+     },
+     {
+      "name": "position",
+      "type": "string"
+     },
+     {
+      "name": "city_wikidata",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "photo_commons",
+      "type": "string"
+     },
+     {
+      "name": "photo_author",
+      "type": "string"
+     },
+     {
+      "name": "photo_licence",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 559
+  },
+  {
+   "name": "d28_armenian_coinage",
+   "path": "data/D28_armenian_coinage.csv",
+   "title": "Coins of Armenia, 3rd c. BC – today",
+   "description": "Հայաստանի դրամներ, մ.թ.ա. 3-րդ դ. – մեր օրեր",
+   "bytes": 112729,
+   "aoe_dataset": "D28",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Record identifier",
+      "description_hy": "Գրառման նույնացուցիչ"
+     },
+     {
+      "name": "period",
+      "type": "string"
+     },
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "group_label",
+      "type": "string"
+     },
+     {
+      "name": "issuer",
+      "type": "string"
+     },
+     {
+      "name": "issuer_hy",
+      "type": "string"
+     },
+     {
+      "name": "reign",
+      "type": "string"
+     },
+     {
+      "name": "mint",
+      "type": "string"
+     },
+     {
+      "name": "mint_hy",
+      "type": "string"
+     },
+     {
+      "name": "latitude",
+      "type": "number"
+     },
+     {
+      "name": "longitude",
+      "type": "number"
+     },
+     {
+      "name": "position",
+      "type": "string"
+     },
+     {
+      "name": "start",
+      "type": "integer",
+      "description": "Start year (negative = BC)",
+      "description_hy": "Սկզբի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "end",
+      "type": "integer",
+      "description": "End year (negative = BC)",
+      "description_hy": "Վերջի տարի (բացասական՝ մ.թ.ա.)"
+     },
+     {
+      "name": "metal",
+      "type": "string"
+     },
+     {
+      "name": "denomination",
+      "type": "string"
+     },
+     {
+      "name": "obverse",
+      "type": "string"
+     },
+     {
+      "name": "reverse",
+      "type": "string"
+     },
+     {
+      "name": "reference",
+      "type": "string"
+     },
+     {
+      "name": "record",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "photo_commons",
+      "type": "string"
+     },
+     {
+      "name": "photo_author",
+      "type": "string"
+     },
+     {
+      "name": "photo_licence",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 187
+  },
+  {
+   "name": "d29_eponyms_theonyms",
+   "path": "data/D29_eponyms_theonyms.csv",
+   "title": "Eponyms and theonyms",
+   "description": "Էպոնիմներ և դիցանուններ",
+   "bytes": 5103,
+   "aoe_dataset": "D29",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Record identifier",
+      "description_hy": "Գրառման նույնացուցիչ"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "name_translit",
+      "type": "string"
+     },
+     {
+      "name": "tradition",
+      "type": "string"
+     },
+     {
+      "name": "ethnonyms",
+      "type": "string"
+     },
+     {
+      "name": "place_names",
+      "type": "string"
+     },
+     {
+      "name": "star_name",
+      "type": "string"
+     },
+     {
+      "name": "etymology_and_rival_readings",
+      "type": "string"
+     },
+     {
+      "name": "status_of_etymology",
+      "type": "string"
+     },
+     {
+      "name": "given_name_D20",
+      "type": "string"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Source citations",
+      "description_hy": "Աղբյուրների հղումներ"
+     }
+    ]
+   },
+   "aoe_records": 13
+  },
+  {
+   "name": "d30_lost_monuments",
+   "path": "data/D30_lost_monuments.csv",
+   "title": "Lost monuments",
+   "description": "Կորսված հուշարձաններ",
+   "bytes": 6083,
+   "aoe_dataset": "D30",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/chronotope.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Record identifier",
+      "description_hy": "Գրառման նույնացուցիչ"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian",
+      "description_hy": "Անվանումը հայերեն"
+     },
+     {
+      "name": "name_en",
+      "type": "string",
+      "description": "Name in English",
+      "description_hy": "Անվանումը անգլերեն"
+     },
+     {
+      "name": "place_hy",
+      "type": "string"
+     },
+     {
+      "name": "place_en",
+      "type": "string"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "coordinates_source",
+      "type": "string"
+     },
+     {
+      "name": "wikidata",
+      "type": "string",
+      "description": "Wikidata QID",
+      "description_hy": "Վիքիտվյալների QID"
+     },
+     {
+      "name": "aoe_record",
+      "type": "string"
+     },
+     {
+      "name": "built_from",
+      "type": "integer"
+     },
+     {
+      "name": "built_to",
+      "type": "integer"
+     },
+     {
+      "name": "built_hy",
+      "type": "string"
+     },
+     {
+      "name": "built_en",
+      "type": "string"
+     },
+     {
+      "name": "built_note_en",
+      "type": "string"
+     },
+     {
+      "name": "lost_from",
+      "type": "integer"
+     },
+     {
+      "name": "lost_to",
+      "type": "integer"
+     },
+     {
+      "name": "lost_hy",
+      "type": "string"
+     },
+     {
+      "name": "lost_en",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "history_en",
+      "type": "string"
+     },
+     {
+      "name": "history_hy",
+      "type": "string"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Source citations",
+      "description_hy": "Աղբյուրների հղումներ"
+     },
+     {
+      "name": "photos",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 2
+  },
+  {
+   "name": "d31_ciae_records",
+   "path": "data/D31_ciae_records.csv",
+   "title": "Inscriptions of the Divan (CIAE, Calfa)",
+   "description": "Դիվանի արձանագրությունները (CIAE, Calfa)",
+   "bytes": 7945709,
+   "aoe_dataset": "D31",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/ciae.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Stable AOE record identifier",
+      "description_hy": "AOE գրառման կայուն նույնացուցիչ"
+     },
+     {
+      "name": "divan_volume",
+      "type": "string"
+     },
+     {
+      "name": "divan_page",
+      "type": "string"
+     },
+     {
+      "name": "divan_number",
+      "type": "string"
+     },
+     {
+      "name": "heading",
+      "type": "string"
+     },
+     {
+      "name": "reference",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     },
+     {
+      "name": "transcription",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "lines",
+      "type": "string"
+     },
+     {
+      "name": "text_status",
+      "type": "string"
+     },
+     {
+      "name": "corrected_fields",
+      "type": "string"
+     },
+     {
+      "name": "review_status",
+      "type": "string"
+     },
+     {
+      "name": "bracket_check",
+      "type": "string"
+     },
+     {
+      "name": "ciae_permalink",
+      "type": "string"
+     },
+     {
+      "name": "citation_en",
+      "type": "string"
+     },
+     {
+      "name": "citation_hy",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 7592
+  },
+  {
+   "name": "contact-contact_clusters",
+   "path": "data/contact/contact_clusters.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets)",
+   "description": "Շփման շղթաներ (Գալիցիա, Տրանսիլվանիա, Կամենեց)",
+   "bytes": 3345,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Record identifier",
+      "description_hy": "Գրառման նույնացուցիչ"
+     },
+     {
+      "name": "meaning",
+      "type": "string"
+     },
+     {
+      "name": "armenian_or_source_form",
+      "type": "string"
+     },
+     {
+      "name": "source_lang",
+      "type": "string"
+     },
+     {
+      "name": "contact_forms",
+      "type": "string"
+     },
+     {
+      "name": "contact_languages",
+      "type": "string"
+     },
+     {
+      "name": "eastern_armenian_forms",
+      "type": "string"
+     },
+     {
+      "name": "lineage_status",
+      "type": "string"
+     },
+     {
+      "name": "process",
+      "type": "string"
+     },
+     {
+      "name": "link_to_galician_strata",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 11
+  },
+  {
+   "name": "contact-contact_given_names",
+   "path": "data/contact/contact_given_names.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets)",
+   "description": "Շփման շղթաներ (Գալիցիա, Տրանսիլվանիա, Կամենեց)",
+   "bytes": 2753,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "armenian",
+      "type": "string"
+     },
+     {
+      "name": "stanislawow_18c (Kopczyńska-Kłos 2014)",
+      "type": "string"
+     },
+     {
+      "name": "mechanism_galicia",
+      "type": "string"
+     },
+     {
+      "name": "transylvania_1898 (Szongott)",
+      "type": "string"
+     },
+     {
+      "name": "mechanism_transylvania",
+      "type": "string"
+     },
+     {
+      "name": "comparison",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 25
+  },
+  {
+   "name": "contact-contact_route_places",
+   "path": "data/contact/contact_route_places.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets)",
+   "description": "Շփման շղթաներ (Գալիցիա, Տրանսիլվանիա, Կամենեց)",
+   "bytes": 2906,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "modern_name",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "precision",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 31
+  },
+  {
+   "name": "contact-kamianets_equivalences",
+   "path": "data/contact/kamianets_equivalences.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets)",
+   "description": "Շփման շղթաներ (Գալիցիա, Տրանսիլվանիա, Կամենեց)",
+   "bytes": 6566,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "form_a",
+      "type": "string"
+     },
+     {
+      "name": "see_also",
+      "type": "string"
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Modification operation (AOE typology)",
+      "description_hy": "Փոփոխության գործողություն (AOE տիպաբանություն)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     }
+    ]
+   },
+   "aoe_records": 72
+  }
+ ]
+}
