@@ -1,0 +1,48 @@
+﻿inscription_id,date,monument,item_no,diplomatic_form,element,etymology_note,evidential_status,lemma,naming_template,role_in_text,segments
+ART0001,1271,Gandzasar,1,Յոհանէս,person,biblical,observed,Յոհանէս,X որդի Y,"donor, leader of the monastery",GIVEN
+ART0001,1271,Gandzasar,2,Իւանէի,person,Georgian-mediated form of John,observed,Իւանէ,X որդի Y,father of the donor,"GIVEN (father, gen.)"
+ART0001,1271,Gandzasar,3,Աթաբեկին,person,Turkic title atabek,to check,Աթաբեկ,title + territory,lord of Khachen,RANK used as name? (tagged forename)
+ART0001,1271,Gandzasar,4,զՈհանու,person,biblical,observed,Ոհան,—,feast name,GIVEN
+ART0001,1271,Gandzasar,5,զԱկոբա,person,biblical (h-less spelling of Յակոբ),observed,Ակոբ,—,feast name,GIVEN
+ART0001,1271,Gandzasar,6,Գանձասարա,place,Armenian,observed,Գանձասար,—,monastery,BASE + HEAD (սար)
+ART0001,1271,Gandzasar,7,Խաչինո,place,Armenian,observed,Խաչեն,—,principality,BASE
+ART0001,1271,Gandzasar,8,զՎարդանաթաղս,place,Armenian (person-to-place),observed,Վարդանաթաղ,—,village,BASE:person Վարդան + HEAD թաղ
+ART0002,1546,Gandzasar,1,Սարգիս,person,Armenian/Christian,observed,Սարգիս,X որդի Y,"donor, catholicos",GIVEN + ECC title (կթղս)
+ART0002,1546,Gandzasar,2,Հատիր մէլիքին,person,title melik (Arabic malik),observed,Հատիր,X որդի Y մէլիք,father of the donor,GIVEN + RANK postposed (մէլիք)
+ART0002,1546,Gandzasar,3,Սայտունին,person,non-Armenian (to check),observed,Սայտուն,թոռն մեծին Y,grandfather,GIVEN + epithet մեծ
+ART0002,1546,Gandzasar,4,Ովանիսիս,person,biblical,observed,Ոհանիս,—,saint,GIVEN
+ART0002,1546,Gandzasar,5,Կասրայ,place,Arabic qasr? (to check),observed,Կասր,—,property,BASE
+ART0002,1546,Gandzasar,6,Առատունոց,place,Armenian,observed,Առատուն,—,property,BASE + -ոց
+ART0002,1546,Gandzasar,7,Գանձասարա,place,Armenian,observed,Գանձասար,—,monastery,BASE + HEAD
+ART0003,13th–14th c.,"Vaghuhas, Surb Astvatsatsin",1,Աղես,person,Turkic agha? (to check),observed,Աղա,—,member of the brotherhood,GIVEN
+ART0003,13th–14th c.,"Vaghuhas, Surb Astvatsatsin",2,Մըլք,person,title melik used as given name,observed,Մլըք,—,member of the brotherhood,GIVEN (from RANK melik)
+ART0003,13th–14th c.,"Vaghuhas, Surb Astvatsatsin",3,Մխիթար,person,Armenian,observed,Մխիթար,—,member of the brotherhood,GIVEN
+ART0003,13th–14th c.,"Vaghuhas, Surb Astvatsatsin",4,Ոհանիսի,person,biblical,observed,Ոհանիս,—,abbot (Տէր),ECC title + GIVEN
+ART0003,13th–14th c.,"Vaghuhas, Surb Astvatsatsin",5,Մըլքդարա,person,title-derived name,observed,Մլըքդար,—,commemorated,GIVEN (from RANK melik + -dar)
+ART0004,1443,Gandzasar,1,Վարդան,person,Iranian stratum,observed,Վարդան,X որդի Y,donor (Տէր),ECC title + GIVEN
+ART0004,1443,Gandzasar,2,Ջալալին,person,Arabic,observed,Ջալալ,X որդի Y,father of the donor,"GIVEN (father, gen.)"
+ART0004,1443,Gandzasar,3,Աղպաստո,person,to check,observed,Աղպաստ,—,ruler,GIVEN
+ART0004,1443,Gandzasar,4,Եղիայի,person,biblical,observed,Եղիա,—,abbot (Տէր),ECC title + GIVEN
+ART0004,1443,Gandzasar,5,Ծակխաչին,place,Armenian,observed,Ծակ խաչ,—,land,BASE + HEAD (խաչ)
+ART0004,1443,Gandzasar,6,Գանձասարայ,place,Armenian,observed,Գանձասար,—,monastery,BASE + HEAD
+ART0005,1368,Gandzasar,1,Յակոբ Միջնայշինեցի,person,biblical; ORIG on village name,observed,Յակոբ,X + origin,donor,GIVEN + ORIG (Միջնաշէն + -եցի)
+ART0005,1368,Gandzasar,2,Յակոբի,person,biblical,observed,Յակոբ,—,saint,GIVEN
+ART0006,1265,Dadivank,1,Սմպատ իշխան,person,Armenian,observed,Սմպատ,X իշխան որդի Y,donor,GIVEN + RANK postposed (իշխան)
+ART0006,1265,Dadivank,2,Լիպ⎣արտ⎦ Մեծին,person,Georgian-Armenian princely name,observed,Լիպարտ,X որդի Y Մեծ,father of the donor,GIVEN + epithet (Մեծ)
+ART0006,1265,Dadivank,3,Աթանասին,person,Greek-Christian,observed,Աթանաս,—,"abbot (Տէր), twice",ECC title + GIVEN
+ART0006,1265,Dadivank,4,Դա⎣դ⎦ու վանաց,place,Armenian,observed,Դադի + վանք,phrasal stage before univerbation into Դադիվանք,monastery,"BASE:person Դադի (gen.) + HEAD վանք (gen.), two words"
+ART0006,1265,Dadivank,5,յԵղեգիս,place,Armenian,observed,Եղեգիս,—,place of the olive press,BASE
+ART0006,1265,Dadivank,6,զԿանաչաւոր,place,Armenian,observed,Կանաչաւոր,—,village,BASE
+ART0006,1265,Dadivank,7,Յ⎣ար⎦ութեան,lexeme,motivating lexeme of the given name Յարութիւն,observed,յարութիւն,—,"feast: Easter, Resurrection Sunday",common noun with initial յ-
+ART0007,1691,Yerits Mankants,1,Սուլէյմանին,person,Arabic-Persian,observed,Սուլէյման,title + name + epithet,Shah of Persia,"GIVEN + RANK (շահ, արքայ)"
+ART0007,1691,Yerits Mankants,2,Սիմէօն,person,biblical,observed,Սիմէօն,—,"builder, catholicos of Aghvank",GIVEN + ECC title
+ART0007,1691,Yerits Mankants,3,Իգնատիոսի,person,Greek-Christian,observed,Իգնատիոս,—,"brother, vardapet",GIVEN + ECC title
+ART0007,1691,Yerits Mankants,4,Սարգիս քահանայն Մեծշինեցոյ,person,Armenian/Christian; English translation of the record renders the ORIG form as ‘the great builder’ (to correct),observed,Սարգիս,որդիք X,"father, priest",GIVEN + ECC title + ORIG (Մեծշէն + -եցի)
+ART0007,1691,Yerits Mankants,5,Աղուանից,place,Armenian exonym of Caucasian Albania,observed,Աղուանք,—,catholicosate,BASE
+ART0007,1691,Yerits Mankants,6,Նոր Սիոնի,place,biblical,observed,Նոր Սիոն,—,name of the church community,BASE (biblical)
+ART0008,1551,Gandzasar,1,Տ⎣է⎦ Ղազար քայանայի Խորանայշատեցոյն,person,biblical; ORIG on village name,observed,Ղազար,title + name + origin,commemorated priest,ECC title + GIVEN + ORIG (Խորանաշատ + -եցի)
+ART0009,1211,Dadivank,1,Գրիգորէս,person,Greek-Christian,observed,Գրիգորես,X որդի Y,builder,GIVEN
+ART0009,1211,Dadivank,2,Հասանա,person,Arabic,observed,Հասան,X որդի Y,father of the builder,"GIVEN (father, gen.)"
+ART0010,1728,Gandzasar,1,Եսաի,person,biblical,observed,Եսայի,X ազգէն Y,catholicos of Aghvank,GIVEN + ECC title
+ART0010,1728,Gandzasar,2,Ջալալ Դօլին,person,Arabic name and honorific,observed,Ջալալ Դօլա,ազգէն Y (lineage by noun),ancestor of the lineage,"GIVEN + honorific (ad-Dawla), tagged as surname"
+ART0010,1728,Gandzasar,3,Աղուանից,place,Armenian exonym of Caucasian Albania,observed,Աղուանք,—,catholicosate,BASE

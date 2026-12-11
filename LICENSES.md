@@ -7,7 +7,10 @@ Armenian Onomastic Ecology (AOE), founded and directed by Gayane R. Hovhannisyan
 |---|---|---|
 | Name "Armenian Onomastic Ecology (AOE)", concept presentation, website texts, design and maps as works | © Gayane R. Hovhannisyan, all rights reserved | Quotation with attribution is welcome; other reuse by written permission |
 | Software (code in index.html, monuments.html and chronotope.html) | © Gayane R. Hovhannisyan, all rights reserved (see LICENSE) | No reuse without written permission; third-party libraries in vendor/ keep their own licences: d3 7.9.0 and topojson-client 3.1.0 (ISC), Leaflet 1.9.4 (BSD-2-Clause, vendor/leaflet/LICENSE) |
-| Derived datasets D1–D12, D14–D20, D22, D23 and their tables | CC BY 4.0 | Credit: "Hovhannisyan, G. R. (2026). Armenian Onomastic Ecology (AOE)" |
+| Derived datasets D1–D12, D14–D20, D23 and their tables | CC BY 4.0 | Credit: "Hovhannisyan, G. R. (2026). Armenian Onomastic Ecology (AOE)" |
+| D22 (Galicia and Podolia) | To be confirmed | AOE coding is CC BY 4.0; the name forms come from editions that include Lehahayer (CC BY-NC-ND 4.0) |
+| Contact chains: data/contact/contact_clusters.csv | CC BY 4.0 | AOE coding of Szongott (1898), public domain |
+| Contact chains: contact_given_names.csv, contact_route_places.csv, kamianets_equivalences.csv | To be confirmed | Sources include Kopczyńska-Kłos (2014) and Agopsowicz (2019, Lehahayer, CC BY-NC-ND 4.0) |
 | D21 (Stanisławów registers and marriage contracts) | CC BY-SA 4.0 | Share-alike required by the source translations |
 | D24 (monuments of Artsakh) | CC BY-SA 4.0 | Share-alike required by the source list (Armenian Wikipedia); records added from the list of the Scientific Research Center of the Historical and Cultural Heritage are credited to the Center |
 | D25 (vishaps of the Republic of Armenia) | CC BY-SA 4.0 | Share-alike required by the source lists (Armenian Wikipedia, Wikidata CC0); each photo keeps the author and licence of its Wikimedia Commons file |
@@ -16,6 +19,7 @@ Armenian Onomastic Ecology (AOE), founded and directed by Gayane R. Hovhannisyan
 | D28 (Coins of Armenia) | CC BY 4.0 | Compiled data. The classical coin types follow Kovacs, F. L. (2016), Armenian Coinage in the Classical Period, as recorded in the IRIS typology (greekcoinage.org) and nomisma.org (CC BY 3.0, attribution kept); the other records cite their sources in each row; each photo is from Wikimedia Commons and keeps the author and licence of its file |
 | D29 (Eponyms and theonyms) | CC BY 4.0 | Compiled data with citation of Dilbaryan 2017 (CC BY-NC 4.0) and Dilbaryan et al. 2026 (CC BY 4.0); no text is reproduced |
 | D30 (Lost monuments) | CC BY 4.0 | Compiled data: dates, places and histories cited to Caucasus Heritage Watch, Monument Watch, AAAS (2010), ICOMOS and the state list of Artsakh (D24), each record with its links; no report text or satellite image is reproduced; each photo is from Wikimedia Commons and keeps the author and licence of its file |
+| D31 (Inscriptions of the Divan, CIAE) | CC BY-SA 4.0 | Derived from the CIAE data (Calfa; github.com/calfa-co/armenian-inscriptions-data), CC BY-SA 4.0; share-alike required. Cite each inscription by the printed Divan (volume, page, number), then the CIAE record and its permalink; cite the corpus as Vidal-Gorène et al. (2026), arXiv:2611.30603 |
 | Chronotope states layer (data/chronotope_states.js) | CC BY 4.0 | Territories from Cliopatria, Seshat Global History Databank (Bennett et al. 2025), clipped and simplified by AOE; Urartu 700–616 BC carries forward the 750–701 BC polygon; photos keep the author and licence of each Wikimedia Commons file |
 | Photos in img/artsakh/ | Scientific Research Center of the Historical and Cultural Heritage, srchch pilot v. 0.1 | Not covered by the dataset licences; Wikimedia Commons photos are shown from Commons under their own licences |
 | D13 (derived from Onomastikon) | CC BY-SA 4.0 | Share-alike required by the source |
