@@ -4,8 +4,8 @@
  "title": "Armenian Onomastic Ecology (AOE) — datasets",
  "description": "Open datasets of the Armenian Onomastic Ecology: anthroponyms, place-names (Chronotope) and monuments. Counts are as of the current records. Հայոց անվանաբանական էկոլոգիայի բաց տվյալաշարերը։",
  "homepage": "https://hovgaya.github.io/",
- "version": "2026-12-10",
- "created": "2026-12-10T00:00:00Z",
+ "version": "2026-12-18",
+ "created": "2026-12-18T00:00:00Z",
  "contributors": [
   {
    "title": "Gayane R. Hovhannisyan",
@@ -842,7 +842,7 @@
    "path": "data/chronotope_names.csv",
    "title": "Chronotope, 3026 BC – AD 2026 — Dated place-names",
    "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Թվագրված տեղանուններ",
-   "bytes": 788298,
+   "bytes": 807253,
    "aoe_dataset": "D16",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/chronotope.html",
@@ -931,14 +931,14 @@
      }
     ]
    },
-   "aoe_records": 2925
+   "aoe_records": 2959
   },
   {
    "name": "chronotope",
    "path": "data/chronotope.json",
    "title": "Chronotope, 3026 BC – AD 2026 — Chronotope records, compact JSON as used by the map",
    "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Քրոնոտոպի գրառումներ՝ քարտեզի կոմպակտ JSON",
-   "bytes": 602118,
+   "bytes": 617349,
    "aoe_dataset": "D16",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/chronotope.html",
@@ -2379,7 +2379,7 @@
    "path": "data/D26_armenian_monuments_abroad.csv",
    "title": "Armenian monuments abroad (Wikidata)",
    "description": "Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ)",
-   "bytes": 28599,
+   "bytes": 30215,
    "aoe_dataset": "D26",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/monuments.html",
@@ -2476,7 +2476,7 @@
      }
     ]
    },
-   "aoe_records": 51
+   "aoe_records": 52
   },
   {
    "name": "d26_adopted_or_shared_buildings",
@@ -2671,7 +2671,7 @@
    "path": "data/D26_review.csv",
    "title": "Armenian monuments abroad (Wikidata) — Under review (not on the map)",
    "description": "Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ) — Ստուգման փուլում (քարտեզում չէ)",
-   "bytes": 2966,
+   "bytes": 2953,
    "aoe_dataset": "D26",
    "aoe_status": "working",
    "aoe_page": "https://hovgaya.github.io/monuments.html",
@@ -3021,7 +3021,7 @@
    "path": "data/D29_eponyms_theonyms.csv",
    "title": "Eponyms and theonyms",
    "description": "Էպոնիմներ և դիցանուններ",
-   "bytes": 5103,
+   "bytes": 15282,
    "aoe_dataset": "D29",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/index.html",
@@ -3085,6 +3085,12 @@
       "type": "string"
      },
      {
+      "name": "primary_source",
+      "type": "string",
+      "description": "Primary source with book and chapter",
+      "description_hy": "Առաջնային աղբյուր՝ գրքով և գլխով"
+     },
+     {
       "name": "sources",
       "type": "string",
       "description": "Source citations",
@@ -3092,7 +3098,7 @@
      }
     ]
    },
-   "aoe_records": 13
+   "aoe_records": 19
   },
   {
    "name": "d30_lost_monuments",
@@ -3539,6 +3545,219 @@
     ]
    },
    "aoe_records": 72
+  },
+  {
+   "name": "d40-iranian-personal-names",
+   "path": "data/D40_iranian_personal_names.csv",
+   "title": "Iranian personal names in Armenian, to AD 1300 — Personal names",
+   "description": "Իրանական անձնանունները հայերենում, մինչև 1300 թ. — Անձնանուններ",
+   "bytes": 30133,
+   "aoe_dataset": "D40",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#iranian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string"
+     },
+     {
+      "name": "name_hy",
+      "type": "string"
+     },
+     {
+      "name": "name_translit",
+      "type": "string"
+     },
+     {
+      "name": "name_class",
+      "type": "string"
+     },
+     {
+      "name": "bearers",
+      "type": "string"
+     },
+     {
+      "name": "attestation",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "number"
+     },
+     {
+      "name": "lon",
+      "type": "number"
+     },
+     {
+      "name": "precision",
+      "type": "string"
+     },
+     {
+      "name": "iranian_form_hubschmann",
+      "type": "string"
+     },
+     {
+      "name": "hubschmann_doubt",
+      "type": "string"
+     },
+     {
+      "name": "hubschmann_no",
+      "type": "integer"
+     },
+     {
+      "name": "hubschmann_page",
+      "type": "integer"
+     },
+     {
+      "name": "ipnb_arm_martirosyan_2021",
+      "type": "string"
+     },
+     {
+      "name": "sadovski_2024",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d40-etymology-claims",
+   "path": "data/D40_etymology_claims.csv",
+   "title": "Iranian personal names in Armenian, to AD 1300 — Etymologies, one row per reading, with its author",
+   "description": "Իրանական անձնանունները հայերենում, մինչև 1300 թ. — Ստուգաբանություններ՝ մեկ տող յուրաքանչյուր մեկնության համար, հեղինակով",
+   "bytes": 23009,
+   "aoe_dataset": "D40",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#iranian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "claim_id",
+      "type": "string"
+     },
+     {
+      "name": "record_id",
+      "type": "string"
+     },
+     {
+      "name": "name_hy",
+      "type": "string"
+     },
+     {
+      "name": "name_translit",
+      "type": "string"
+     },
+     {
+      "name": "source_form_and_gloss",
+      "type": "string"
+     },
+     {
+      "name": "author",
+      "type": "string"
+     },
+     {
+      "name": "cited_in",
+      "type": "string"
+     },
+     {
+      "name": "stance",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d40-hubschmann-other-names",
+   "path": "data/D40_hubschmann_other_names.csv",
+   "title": "Iranian personal names in Armenian, to AD 1300 — Kept apart: Hübschmann's place-names, peoples, gods and titles",
+   "description": "Իրանական անձնանունները հայերենում, մինչև 1300 թ. — Առանձին. Հյուբշմանի տեղանունները, ժողովրդանունները, դիցանունները և տիտղոսները",
+   "bytes": 9988,
+   "aoe_dataset": "D40",
+   "aoe_status": "excluded-records",
+   "aoe_page": "https://hovgaya.github.io/index.html#iranian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string"
+     },
+     {
+      "name": "name_hy",
+      "type": "string"
+     },
+     {
+      "name": "name_translit",
+      "type": "string"
+     },
+     {
+      "name": "name_class",
+      "type": "string"
+     },
+     {
+      "name": "referent",
+      "type": "string"
+     },
+     {
+      "name": "iranian_form_hubschmann",
+      "type": "string"
+     },
+     {
+      "name": "hubschmann_doubt",
+      "type": "string"
+     },
+     {
+      "name": "hubschmann_no",
+      "type": "integer"
+     },
+     {
+      "name": "hubschmann_page",
+      "type": "integer"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     }
+    ]
+   }
   }
  ]
 }

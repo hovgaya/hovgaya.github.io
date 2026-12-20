@@ -1,8 +1,8 @@
 # AOE data / AOE տվյալներ
 
-This folder holds the open datasets of the Armenian Onomastic Ecology (AOE). The website reads its own display files (`*.js`); researchers should use the CSV, GeoJSON and JSON files listed here. Counts are as of the current records (2026-12-10).
+This folder holds the open datasets of the Armenian Onomastic Ecology (AOE). The website reads its own display files (`*.js`); researchers should use the CSV, GeoJSON and JSON files listed here. Counts are as of the current records (2026-12-18).
 
-Այս թղթապանակում են Հայոց անվանաբանական էկոլոգիայի (AOE) բաց տվյալաշարերը։ Կայքը կարդում է իր ցուցադրական ֆայլերը (`*.js`), իսկ հետազոտողների համար են այստեղ թվարկված CSV, GeoJSON և JSON ֆայլերը։ Թվերը՝ այս պահի գրանցումներով (2026-12-10)։
+Այս թղթապանակում են Հայոց անվանաբանական էկոլոգիայի (AOE) բաց տվյալաշարերը։ Կայքը կարդում է իր ցուցադրական ֆայլերը (`*.js`), իսկ հետազոտողների համար են այստեղ թվարկված CSV, GeoJSON և JSON ֆայլերը։ Թվերը՝ այս պահի գրանցումներով (2026-12-18)։
 
 ## Start here / Սկսել այստեղից
 
@@ -270,7 +270,7 @@ _CSV, 1 records / գրառում; CC BY 4.0; status: published_
 
 **[`chronotope_names.csv`](chronotope_names.csv)**: Chronotope, 3026 BC – AD 2026 — Dated place-names  
 Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Թվագրված տեղանուններ  
-_CSV, 2925 records / գրառում; CC BY 4.0; status: published_
+_CSV, 2959 records / գրառում; CC BY 4.0; status: published_
 
 | column | type | meaning | նշանակություն |
 |---|---|---|---|
@@ -640,7 +640,7 @@ _CSV, 49 records / գրառում; CC BY-SA 4.0; status: published_
 
 **[`D26_armenian_monuments_abroad.csv`](D26_armenian_monuments_abroad.csv)**: Armenian monuments abroad (Wikidata)  
 Հայկական հուշարձաններ սահմաններից դուրս (Վիքիտվյալներ)  
-_CSV, 51 records / գրառում; CC BY 4.0; status: published_
+_CSV, 52 records / գրառում; CC BY 4.0; status: published_
 
 | column | type | meaning | նշանակություն |
 |---|---|---|---|
@@ -792,7 +792,7 @@ _CSV, 187 records / գրառում; CC BY 4.0; status: published_
 
 **[`D29_eponyms_theonyms.csv`](D29_eponyms_theonyms.csv)**: Eponyms and theonyms  
 Էպոնիմներ և դիցանուններ  
-_CSV, 13 records / գրառում; CC BY 4.0; status: published_
+_CSV, 19 records / գրառում; CC BY 4.0; status: published_
 
 | column | type | meaning | նշանակություն |
 |---|---|---|---|
@@ -807,6 +807,7 @@ _CSV, 13 records / գրառում; CC BY 4.0; status: published_
 | `etymology_and_rival_readings` | string |  |  |
 | `status_of_etymology` | string |  |  |
 | `given_name_D20` | string |  |  |
+| `primary_source` | string | Primary source with book and chapter | Առաջնային աղբյուր՝ գրքով և գլխով |
 | `sources` | string | Source citations | Աղբյուրների հղումներ |
 
 ### D30
