@@ -3764,7 +3764,7 @@
    "path": "data/D41_szongott_surnames.csv",
    "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Surnames, one row per headword",
    "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Ազգանուններ՝ մեկ տող յուրաքանչյուր գլխաբառի համար",
-   "bytes": 488387,
+   "bytes": 494366,
    "aoe_dataset": "D41",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
@@ -3801,6 +3801,14 @@
      },
      {
       "name": "etymology_szongott",
+      "type": "string"
+     },
+     {
+      "name": "armenian_original",
+      "type": "string"
+     },
+     {
+      "name": "armenian_relation",
       "type": "string"
      },
      {

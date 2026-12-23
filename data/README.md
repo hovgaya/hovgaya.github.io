@@ -942,6 +942,8 @@ _CSV, 1183 records / գրառում; CC BY 4.0; status: published_
 | `pdf_page` | string |
 | `armenian_script_printed` | string |
 | `etymology_szongott` | string |
+| `armenian_original` | string |
+| `armenian_relation` | string |
 | `source_language_part3` | string |
 | `status_1897_part3` | string |
 | `part3_classes` | string |
