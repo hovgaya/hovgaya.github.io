@@ -916,6 +916,74 @@ _CSV, 31 records / գրառում; to be confirmed; status: published_
 | `evidence` | string |  |  |
 | `precision` | string |  |  |
 
+**[`contact/contact_map_points.csv`](contact/contact_map_points.csv)**: Language-contact map: names with a place  
+Լեզվական շփումների քարտեզ. վայր ունեցող անուններ  
+_CSV, 1,000 records / գրառում; to be confirmed; status: published_
+
+| column | type | meaning | նշանակություն |
+|---|---|---|---|
+| `point_id` | string |  |  |
+| `contact_language` | string |  |  |
+| `source_language` | string |  |  |
+| `name` | string |  |  |
+| `armenian_form` | string |  |  |
+| `direction` | string |  |  |
+| `contact_evidence` | string |  |  |
+| `meaning_or_etymology` | string |  |  |
+| `place` | string | Place | Վայր |
+| `lat` | number | Latitude, WGS84 decimal degrees | Լայնություն, WGS84, տասնորդական աստիճաններ |
+| `lon` | number | Longitude, WGS84 decimal degrees | Երկայնություն, WGS84, տասնորդական աստիճաններ |
+| `coord_precision` | string | Precision of the coordinates | Կոորդինատների ճշտությունը |
+| `coord_source` | string |  |  |
+| `basis_of_place` | string |  |  |
+| `first_year` | string |  |  |
+| `last_year` | string |  |  |
+| `mentions` | integer |  |  |
+| `certainty` | string |  |  |
+| `source` | string | Source citation | Աղբյուրի հղում |
+| `record_id` | string | Stable AOE record identifier | AOE գրառման կայուն նույնացուցիչ |
+
+**[`contact/contact_map_threads.csv`](contact/contact_map_threads.csv)**: Language-contact map: name threads  
+Լեզվական շփումների քարտեզ. անվան թելեր  
+_CSV, 95 records / գրառում; to be confirmed; status: published_
+
+| column | type | meaning | նշանակություն |
+|---|---|---|---|
+| `thread_id` | string |  |  |
+| `thread_title` | string |  |  |
+| `thread_kind` | string |  |  |
+| `node_id` | string |  |  |
+| `order` | integer |  |  |
+| `place` | string | Place | Վայր |
+| `lat` | number | Latitude, WGS84 decimal degrees | Լայնություն, WGS84, տասնորդական աստիճաններ |
+| `lon` | number | Longitude, WGS84 decimal degrees | Երկայնություն, WGS84, տասնորդական աստիճաններ |
+| `coord_precision` | string | Precision of the coordinates | Կոորդինատների ճշտությունը |
+| `date` | string | Date as given by the source | Թվականը՝ ըստ աղբյուրի |
+| `recorded_form` | string |  |  |
+| `armenian_form` | string |  |  |
+| `segment_reading` | string |  |  |
+| `operation` | string | Modification operation (AOE typology) | Փոփոխության գործողություն (AOE տիպաբանություն) |
+| `agent` | string |  |  |
+| `evidential_status` | string |  |  |
+| `linked_from` | string |  |  |
+| `link_status` | string |  |  |
+| `source` | string | Source citation | Աղբյուրի հղում |
+| `record_ids` | string |  |  |
+
+**[`contact/contact_map_unmapped.csv`](contact/contact_map_unmapped.csv)**: Language-contact map: names without a place, with the reason  
+Լեզվական շփումների քարտեզ. վայր չունեցող անուններ՝ պատճառով  
+_CSV, 354 records / գրառում; to be confirmed; status: published_
+
+| column | type | meaning | նշանակություն |
+|---|---|---|---|
+| `unmapped_id` | string |  |  |
+| `contact_language` | string |  |  |
+| `name` | string |  |  |
+| `armenian_form` | string |  |  |
+| `reason` | string |  |  |
+| `source` | string | Source citation | Աղբյուրի հղում |
+| `record_id` | string | Stable AOE record identifier | AOE գրառման կայուն նույնացուցիչ |
+
 **[`contact/kamianets_equivalences.csv`](contact/kamianets_equivalences.csv)**: Contact chains (Galicia, Transylvania, Kamianets)  
 Շփման շղթաներ (Գալիցիա, Տրանսիլվանիա, Կամենեց)  
 _CSV, 72 records / գրառում; to be confirmed; status: published_

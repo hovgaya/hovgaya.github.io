@@ -11,6 +11,7 @@ Armenian Onomastic Ecology (AOE), founded and directed by Gayane R. Hovhannisyan
 | D22 (Galicia and Podolia) | To be confirmed | AOE coding is CC BY 4.0; the name forms come from editions that include Lehahayer (CC BY-NC-ND 4.0) |
 | Contact chains: data/contact/contact_clusters.csv | CC BY 4.0 | AOE coding of Szongott (1898), public domain |
 | Contact chains: contact_given_names.csv, contact_route_places.csv, kamianets_equivalences.csv | To be confirmed | Sources include Kopczyńska-Kłos (2014) and Agopsowicz (2019, Lehahayer, CC BY-NC-ND 4.0) |
+| Contact chains: contact_map_points.csv, contact_map_threads.csv, contact_map_unmapped.csv | To be confirmed | Built from D21 (CC BY-SA 4.0), D22 (includes Lehahayer, CC BY-NC-ND 4.0), D33, D40, D41 and Hübschmann (1897), public domain; each row names its source |
 | D21 (Stanisławów registers and marriage contracts) | CC BY-SA 4.0 | Share-alike required by the source translations |
 | D24 (monuments of Artsakh) | CC BY-SA 4.0 | Share-alike required by the source list (Armenian Wikipedia); records added from the list of the Scientific Research Center of the Historical and Cultural Heritage are credited to the Center |
 | D25 (vishaps of the Republic of Armenia) | CC BY-SA 4.0 | Share-alike required by the source lists (Armenian Wikipedia, Wikidata CC0); each photo keeps the author and licence of its Wikimedia Commons file |

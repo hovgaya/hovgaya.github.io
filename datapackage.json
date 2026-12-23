@@ -3547,6 +3547,296 @@
    "aoe_records": 72
   },
   {
+   "name": "contact-contact_map_points",
+   "path": "data/contact/contact_map_points.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets): Language-contact map: names with a place",
+   "description": "Լեզվական շփումների քարտեզ. վայր ունեցող անուններ",
+   "bytes": 349119,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "point_id",
+      "type": "string"
+     },
+     {
+      "name": "contact_language",
+      "type": "string"
+     },
+     {
+      "name": "source_language",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "armenian_form",
+      "type": "string"
+     },
+     {
+      "name": "direction",
+      "type": "string"
+     },
+     {
+      "name": "contact_evidence",
+      "type": "string"
+     },
+     {
+      "name": "meaning_or_etymology",
+      "type": "string"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "coord_precision",
+      "type": "string",
+      "description": "Precision of the coordinates",
+      "description_hy": "Կոորդինատների ճշտությունը"
+     },
+     {
+      "name": "coord_source",
+      "type": "string"
+     },
+     {
+      "name": "basis_of_place",
+      "type": "string"
+     },
+     {
+      "name": "first_year",
+      "type": "string"
+     },
+     {
+      "name": "last_year",
+      "type": "string"
+     },
+     {
+      "name": "mentions",
+      "type": "integer"
+     },
+     {
+      "name": "certainty",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Stable AOE record identifier",
+      "description_hy": "AOE գրառման կայուն նույնացուցիչ"
+     }
+    ]
+   },
+   "aoe_records": 1000
+  },
+  {
+   "name": "contact-contact_map_threads",
+   "path": "data/contact/contact_map_threads.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets): Language-contact map: name threads",
+   "description": "Լեզվական շփումների քարտեզ. անվան թելեր",
+   "bytes": 29589,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "thread_id",
+      "type": "string"
+     },
+     {
+      "name": "thread_title",
+      "type": "string"
+     },
+     {
+      "name": "thread_kind",
+      "type": "string"
+     },
+     {
+      "name": "node_id",
+      "type": "string"
+     },
+     {
+      "name": "order",
+      "type": "integer"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Place",
+      "description_hy": "Վայր"
+     },
+     {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitude, WGS84 decimal degrees",
+      "description_hy": "Լայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitude, WGS84 decimal degrees",
+      "description_hy": "Երկայնություն, WGS84, տասնորդական աստիճաններ"
+     },
+     {
+      "name": "coord_precision",
+      "type": "string",
+      "description": "Precision of the coordinates",
+      "description_hy": "Կոորդինատների ճշտությունը"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Date as given by the source",
+      "description_hy": "Թվականը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "recorded_form",
+      "type": "string"
+     },
+     {
+      "name": "armenian_form",
+      "type": "string"
+     },
+     {
+      "name": "segment_reading",
+      "type": "string"
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Modification operation (AOE typology)",
+      "description_hy": "Փոփոխության գործողություն (AOE տիպաբանություն)"
+     },
+     {
+      "name": "agent",
+      "type": "string"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "linked_from",
+      "type": "string"
+     },
+     {
+      "name": "link_status",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "record_ids",
+      "type": "string"
+     }
+    ]
+   },
+   "aoe_records": 95
+  },
+  {
+   "name": "contact-contact_map_unmapped",
+   "path": "data/contact/contact_map_unmapped.csv",
+   "title": "Contact chains (Galicia, Transylvania, Kamianets): Language-contact map: names without a place, with the reason",
+   "description": "Լեզվական շփումների քարտեզ. վայր չունեցող անուններ՝ պատճառով",
+   "bytes": 49639,
+   "aoe_dataset": "contact chains",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "to be confirmed",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "unmapped_id",
+      "type": "string"
+     },
+     {
+      "name": "contact_language",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "armenian_form",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Source citation",
+      "description_hy": "Աղբյուրի հղում"
+     },
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Stable AOE record identifier",
+      "description_hy": "AOE գրառման կայուն նույնացուցիչ"
+     }
+    ]
+   },
+   "aoe_records": 354
+  },
+  {
    "name": "d40-iranian-personal-names",
    "path": "data/D40_iranian_personal_names.csv",
    "title": "Iranian personal names in Armenian, to AD 1300 — Personal names",

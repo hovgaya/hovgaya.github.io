@@ -61,7 +61,7 @@ p{max-width:72ch}
 #map .mk{cursor:pointer;stroke:var(--paper);vector-effect:non-scaling-stroke}
 #map .mk:hover,#map .mk.sel{stroke:var(--ink)}
 #map .lbl{font:500 12px var(--f-body);fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
-#map .arc{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.75}
+/*CONTACT-CSS*/:root{--c-iranian:#1d519a;--c-hungarian:#b13906;--c-romanian:#a58a15;--c-slavic:#da52c6;--c-turkic:#06846d;--c-other:#6f7778;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--c-iranian:#559ffc;--c-hungarian:#b05831;--c-romanian:#ba9807;--c-slavic:#cf1db5;--c-turkic:#239379;--c-other:#a3abad;}}:root[data-theme="dark"]{--c-iranian:#559ffc;--c-hungarian:#b05831;--c-romanian:#ba9807;--c-slavic:#cf1db5;--c-turkic:#239379;--c-other:#a3abad;}#map .c-mk{cursor:pointer}#map .c-mk .ring{fill:var(--paper)}#map .c-mk .slice{stroke:var(--paper);stroke-width:1}#map .c-mk .edge{fill:none;stroke:var(--ink);stroke-width:1}#map .c-mk:hover .edge,#map .c-mk:focus .edge,#map .c-mk.sel .edge{stroke-width:3}#map .c-mk:focus{outline:none}#map .c-mk.on .edge{stroke-width:2.4}#map .c-mk.dim{opacity:.35}#map .c-thread{stroke:var(--ink);opacity:.8;pointer-events:none}#map .c-thread.dim{opacity:.1}#map .c-orig{stroke:var(--muted);stroke-width:1.1;opacity:.7}#map .c-hit{fill:none;stroke:transparent;stroke-width:12;vector-effect:non-scaling-stroke;cursor:pointer}.c-tab{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}.c-tab th,.c-tab td{padding:4px 6px 4px 0;border-bottom:1px solid var(--rule);text-align:left}.c-tab .n{text-align:right}.c-zoom{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.c-key{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--muted);margin:6px 0}.c-note{font-size:12px;color:var(--muted)}.c-list{list-style:none;padding:0;margin:4px 0}.c-list li{border-bottom:1px solid var(--rule);padding:6px 0;font-size:14px;overflow-wrap:anywhere}.c-list .sub{font-size:12.5px;color:var(--muted)}.c-list .src{font-size:11.5px}ol.c-nodes{list-style:decimal;padding-left:22px}.c-pl{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;text-align:left}.c-det summary{cursor:pointer;font-weight:600;font-size:14px;padding:6px 0}#c-q{width:100%;margin:4px 0 8px}/*CONTACT-CSS-END*/#map .arc{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.75}
 .mapnote{font-size:12px;color:var(--muted);padding:8px 12px;border-top:1px solid var(--rule)}
 .slip{padding:14px 16px;max-height:calc(min(62.5vw,780px) + 90px);overflow:auto}
 @media (max-width:900px){.slip{max-height:none}}
@@ -155,6 +155,31 @@ details.more>summary{cursor:pointer;color:var(--dias);font-size:13.5px;margin:4p
 </style>
 <script data-goatcounter="https://aoe.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style id="aoe-i18n-css">html[data-ui="hy"] [data-lang="en"],html[data-ui="en"] [data-lang="hy"]{display:none!important}.ui-lang{display:inline-flex;gap:2px;margin-left:8px;align-items:center}.ui-lang button{font:500 12px "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.03em;border:1px solid #b9c2bf;background:transparent;color:inherit;padding:3px 8px;border-radius:3px;cursor:pointer}.ui-lang button[aria-pressed="true"]{background:#1e2a2f;color:#fff;border-color:#1e2a2f}</style>
+<!--SEARCH-CSS--><style id="aoe-search-css">
+#aoe-search{position:relative;margin:12px 0 4px;font:14px/1.45 "IBM Plex Sans",system-ui,sans-serif}
+#aoe-search label{display:block;font-weight:600;margin-bottom:4px}
+#aoe-search .h{color:var(--muted);font-size:12.5px;margin:4px 0 0;max-width:none}
+#aoe-search input{display:block;width:100%;font:16px/1.3 "IBM Plex Sans","Noto Serif Armenian",system-ui,sans-serif;color:var(--ink);background:var(--paper,#fff);border:1px solid var(--muted);border-radius:4px;padding:9px 12px}
+#aoe-search-out{position:absolute;left:0;right:0;top:100%;z-index:1600;margin-top:4px;max-height:min(72vh,640px);overflow:auto;background:var(--paper,#fff);color:var(--ink);border:1px solid var(--muted);border-radius:4px;box-shadow:0 10px 30px #0003;padding:4px 0 8px}
+#aoe-search-out h3{font:600 13px/1.4 "IBM Plex Sans",system-ui,sans-serif;margin:10px 14px 4px;color:var(--ink)}
+#aoe-search-out h3 small{font-weight:400;color:var(--muted)}
+#aoe-search-out ul{list-style:none;margin:0;padding:0}
+#aoe-search-out li a{display:block;padding:5px 14px;color:var(--ink);text-decoration:none}
+#aoe-search-out li a:hover,#aoe-search-out li a:focus{background:var(--chip,#f1ede4);outline:0}
+#aoe-search-out li a:focus-visible{box-shadow:inset 3px 0 0 var(--accent,var(--acc))}
+#aoe-search-out .n{font-size:15px}
+#aoe-search-out .n>span{color:var(--muted);margin-left:6px}
+#aoe-search-out .w,#aoe-search-out .d{display:block;font-size:12.5px;color:var(--muted)}
+#aoe-search-out .w{color:var(--ink)}
+#aoe-search-out .m{margin:8px 14px;color:var(--muted);max-width:none}
+#aoe-search-out .m a{color:inherit}
+#aoe-search-out button{font:500 13px "IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:none;border:0;padding:5px 14px;cursor:pointer;text-decoration:underline}
+.aoe-hit{outline:2px solid var(--accent,var(--acc));outline-offset:2px}
+.aoe-nav #aoe-search{flex:4 1 130px;max-width:270px;margin:0 6px}
+.aoe-nav #aoe-search input{font-size:13px;padding:4px 8px}
+.aoe-nav #aoe-search-out{left:auto;right:0;width:min(520px,calc(100vw - 24px))}
+@media (max-width:760px){.aoe-nav #aoe-search{flex:1 0 100%;max-width:none;margin:4px 0}.aoe-nav #aoe-search input{font-size:16px}.aoe-nav #aoe-search-out{left:0;right:0;width:auto}}
+</style><!--/SEARCH-CSS-->
 </head>
 <body>
 
@@ -171,6 +196,7 @@ details.more>summary{cursor:pointer;color:var(--dias);font-size:13.5px;margin:4p
     <a href="#about" data-v="about"><span data-lang="en">About</span><span data-lang="hy" lang="hy">Նախագծի մասին</span></a>
   <span class="ui-lang" role="group" aria-label="Լեզու · Language"><button type="button" data-ui-l="hy" lang="hy">ՀԱՅ</button><button type="button" data-ui-l="en" lang="en">EN</button></span></nav>
 </header>
+<!--SEARCH--><div id="aoe-search" role="search"><label for="aoe-search-q"><span data-lang="en">Search for a name across the site</span><span data-lang="hy" lang="hy">Որոնել անուն ամբողջ կայքում</span></label><input id="aoe-search-q" type="search" placeholder="Surname, given name, place or monument" data-hy-ph="Ազգանուն, անձնանուն, տեղանուն կամ հուշարձան" autocomplete="off" autocapitalize="off" spellcheck="false" aria-controls="aoe-search-out" aria-expanded="false"><p class="h"><span data-lang="en">Armenian, Latin or Russian letters, with or without accents. Spellings of one name find each other: Կարապետյան, Karapetyan, Garabedian.</span><span data-lang="hy" lang="hy">Հայերեն, լատիներեն կամ ռուսերեն տառերով, նշագրերով կամ առանց դրանց։ Նույն անվան տարբեր գրությունները գտնում են միմյանց՝ Կարապետյան, Karapetyan, Garabedian։</span></p><div id="aoe-search-out" role="region" aria-label="Search results" data-hy-aria="Որոնման արդյունքներ" hidden></div></div><!--/SEARCH-->
 
 <!-- HOME -->
 <section id="v-home" data-view="home">
@@ -219,7 +245,7 @@ details.more>summary{cursor:pointer;color:var(--dias);font-size:13.5px;margin:4p
           <button class="btn" id="z-cau" aria-pressed="false"><span data-lang="en">Artsakh</span><span data-lang="hy" lang="hy">Արցախ</span></button>
           <button class="btn" id="z-ind" aria-pressed="false"><span data-lang="en">India</span><span data-lang="hy" lang="hy">Հնդկաստան</span></button>
           <button class="btn" id="z-na" aria-pressed="false"><span data-lang="en">North America</span><span data-lang="hy" lang="hy">Հյուսիսային Ամերիկա</span></button>
-          <button class="btn" id="z-sa" aria-pressed="false"><span data-lang="en">Argentina</span><span data-lang="hy" lang="hy">Արգենտինա</span></button><button class="btn" id="z-thread" aria-pressed="false"><span data-lang="en">Arathoon</span><span data-lang="hy" lang="hy">Արաթուն</span></button>
+          <button class="btn" id="z-sa" aria-pressed="false"><span data-lang="en">Argentina</span><span data-lang="hy" lang="hy">Արգենտինա</span></button><!--CONTACT-BTN--><button class="btn" id="z-contact" aria-pressed="false"><span data-lang="en">Language contacts</span><span data-lang="hy" lang="hy">Լեզվական շփումներ</span></button><!--/CONTACT-BTN--><button class="btn" id="z-thread" aria-pressed="false"><span data-lang="en">Arathoon</span><span data-lang="hy" lang="hy">Արաթուն</span></button>
         </div>
         <div class="grp" role="group" aria-label="Layers" data-hy-aria="Շերտեր">
           <label class="tog"><input type="checkbox" id="l-home" checked><span class="sw" style="background:var(--home)"></span><span data-lang="en">Inscriptions</span><span data-lang="hy" lang="hy">Արձանագրություններ</span></label>
@@ -231,10 +257,10 @@ details.more>summary{cursor:pointer;color:var(--dias);font-size:13.5px;margin:4p
           <span class="eyebrow"><span data-lang="en">Diaspora datasets (separate)</span><span data-lang="hy" lang="hy">Սփյուռքի տվյալաշարեր (առանձին)</span></span>
           <label class="tog"><input type="checkbox" id="l-aia"><span class="sw" style="background:var(--na)"></span><span data-lang="en">Immigration records</span><span data-lang="hy" lang="hy">Ներգաղթի գրանցումներ</span></label>
           <label class="tog"><input type="checkbox" id="l-list"><span class="sw" style="background:var(--list)"></span><span data-lang="en">Name lists</span><span data-lang="hy" lang="hy">Անվանացանկեր</span></label><label class="tog"><input type="checkbox" id="l-thread"><span class="sw" style="background:var(--thread)"></span><span data-lang="en">Name threads</span><span data-lang="hy" lang="hy">Անվան թելեր</span></label>
-        </div>
+        </div><!--CONTACT-GRP--><div class="grp" role="group" aria-label="Language contacts" data-hy-aria="Լեզվական շփումներ"><span class="eyebrow"><span data-lang="en">Language contacts</span><span data-lang="hy" lang="hy">Լեզվական շփումներ</span></span><label class="tog"><input type="checkbox" id="c-iranian"><span class="sw" style="background:var(--c-iranian)"></span><span data-lang="en">Iranian</span><span data-lang="hy" lang="hy">Իրանական</span></label><label class="tog"><input type="checkbox" id="c-hungarian"><span class="sw" style="background:var(--c-hungarian)"></span><span data-lang="en">Hungarian</span><span data-lang="hy" lang="hy">Հունգարերեն</span></label><label class="tog"><input type="checkbox" id="c-romanian"><span class="sw" style="background:var(--c-romanian)"></span><span data-lang="en">Romanian</span><span data-lang="hy" lang="hy">Ռումիներեն</span></label><label class="tog"><input type="checkbox" id="c-slavic"><span class="sw" style="background:var(--c-slavic)"></span><span data-lang="en">Polish, Ukrainian</span><span data-lang="hy" lang="hy">Լեհերեն, ուկրաիներեն</span></label><label class="tog"><input type="checkbox" id="c-turkic"><span class="sw" style="background:var(--c-turkic)"></span><span data-lang="en">Turkic</span><span data-lang="hy" lang="hy">Թյուրքական</span></label><label class="tog"><input type="checkbox" id="c-other"><span class="sw" style="background:var(--c-other)"></span><span data-lang="en">Other</span><span data-lang="hy" lang="hy">Այլ</span></label><label class="tog"><input type="checkbox" id="c-threads"><span data-lang="en">Contact threads</span><span data-lang="hy" lang="hy">Շփման թելեր</span></label><label class="tog"><input type="checkbox" id="c-orig"><span data-lang="en">Surnames of origin</span><span data-lang="hy" lang="hy">Ծագումնանուններ</span></label></div><!--/CONTACT-GRP-->
       </div>
       <svg id="map" role="img" aria-label="Map of the Armenian onomastic ecology" data-hy-aria="Հայոց անվանաբանական էկոլոգիայի քարտեզ"></svg>
-      <div class="mapnote"><span data-lang="en">Points mark monuments (ArtsakhEpiC), the cities of the EAP1721 stones and the origin towns named on them. Contact environments of the worked examples are placed at symbolic anchors, not places of attestation. Borders: Natural Earth, for orientation only; a name at a place documents a naming relation, not a territorial claim. The layers under "Diaspora datasets" come from separate datasets (D-series; see the diaspora sections of Names, and Sources › Data), not from the article's supplementary package, and are off by default. Immigration records join the place of origin to the North American town the immigrant was going to (Armenian Immigration Project, M. B. Arslan; the 70 largest flows). Name lists open aggregates of the Glendale and Boston payrolls, the Marseille death register (INSEE), the Argentine surname register (RENAPER) and two FIBIS Calcutta collections. Drag to pan, scroll or pinch to zoom.</span><span data-lang="hy" lang="hy">Կետերը նշում են հուշարձանները (ArtsakhEpiC), EAP1721 քարերի քաղաքները և դրանց վրա նշված ծագման քաղաքները։ Մշակված օրինակների շփման միջավայրերը տեղադրված են խորհրդանշական հենակետերում, ոչ թե վկայության վայրերում։ Սահմանները՝ Natural Earth, միայն կողմնորոշման համար. վայրում նշված անունը փաստագրում է անվանման հարաբերություն, ոչ թե տարածքային հավակնություն։ «Սփյուռքի տվյալաշարեր» խմբի շերտերը գալիս են առանձին տվյալաշարերից (D շարք. տե՛ս Անունների սփյուռքյան բաժինները և Աղբյուրներ › Տվյալներ), ոչ թե հոդվածի լրացուցիչ նյութերի փաթեթից, և սկզբում անջատված են։ Ներգաղթի գրանցումները ծագման վայրը միացնում են Հյուսիսային Ամերիկայի այն քաղաքին, ուր գնում էր ներգաղթյալը (Հայկական ներգաղթի նախագիծ, Մ. Բ. Արսլան. 70 ամենամեծ հոսքերը)։ Անվանացանկերը բացում են Գլենդելի և Բոստոնի աշխատավարձային ցուցակների, Մարսելի մահվան ռեգիստրի (INSEE), Արգենտինայի ազգանունների ռեգիստրի (RENAPER) և FIBIS-ի Կալկաթայի երկու հավաքածուի ամփոփումները։ Քաշեք՝ տեղաշարժելու համար, պտտեք անիվը կամ սեղմեք երկու մատով՝ մեծացնելու համար։</span></div>
+      <div class="mapnote"><span data-lang="en">Points mark monuments (ArtsakhEpiC), the cities of the EAP1721 stones and the origin towns named on them. Contact environments of the worked examples are placed at symbolic anchors, not places of attestation. Borders: Natural Earth, for orientation only; a name at a place documents a naming relation, not a territorial claim. The layers under "Diaspora datasets" come from separate datasets (D-series; see the diaspora sections of Names, and Sources › Data), not from the article's supplementary package, and are off by default. Immigration records join the place of origin to the North American town the immigrant was going to (Armenian Immigration Project, M. B. Arslan; the 70 largest flows). Name lists open aggregates of the Glendale and Boston payrolls, the Marseille death register (INSEE), the Argentine surname register (RENAPER) and two FIBIS Calcutta collections. Drag to pan, scroll or pinch to zoom.<!--CONTACT-NEN--> Language contacts mark names in which a neighbouring language is recorded, at the place the source gives; names without a place are left off.<!--/CONTACT-NEN--></span><span data-lang="hy" lang="hy">Կետերը նշում են հուշարձանները (ArtsakhEpiC), EAP1721 քարերի քաղաքները և դրանց վրա նշված ծագման քաղաքները։ Մշակված օրինակների շփման միջավայրերը տեղադրված են խորհրդանշական հենակետերում, ոչ թե վկայության վայրերում։ Սահմանները՝ Natural Earth, միայն կողմնորոշման համար. վայրում նշված անունը փաստագրում է անվանման հարաբերություն, ոչ թե տարածքային հավակնություն։ «Սփյուռքի տվյալաշարեր» խմբի շերտերը գալիս են առանձին տվյալաշարերից (D շարք. տե՛ս Անունների սփյուռքյան բաժինները և Աղբյուրներ › Տվյալներ), ոչ թե հոդվածի լրացուցիչ նյութերի փաթեթից, և սկզբում անջատված են։ Ներգաղթի գրանցումները ծագման վայրը միացնում են Հյուսիսային Ամերիկայի այն քաղաքին, ուր գնում էր ներգաղթյալը (Հայկական ներգաղթի նախագիծ, Մ. Բ. Արսլան. 70 ամենամեծ հոսքերը)։ Անվանացանկերը բացում են Գլենդելի և Բոստոնի աշխատավարձային ցուցակների, Մարսելի մահվան ռեգիստրի (INSEE), Արգենտինայի ազգանունների ռեգիստրի (RENAPER) և FIBIS-ի Կալկաթայի երկու հավաքածուի ամփոփումները։ Քաշեք՝ տեղաշարժելու համար, պտտեք անիվը կամ սեղմեք երկու մատով՝ մեծացնելու համար։<!--CONTACT-NHY--> Լեզվական շփումները նշում են անուններ, որոնցում արձանագրված է հարևան լեզուն՝ աղբյուրում տրված վայրում. առանց վայրի անունները քարտեզին չեն։<!--/CONTACT-NHY--></span></div>
     </div>
     <aside class="plate slip" id="slip" aria-live="polite"></aside>
   </div>
@@ -781,7 +807,7 @@ $('#t-coord tbody').innerHTML=coordRows.map(r=>`<tr><td>${esc(r[0])}</td><td>${H
 
 /* ---------- routing ---------- */
 const VIEWS=['home','names','model','sources','about'];
-const ALIAS={map:['names',null],diaspora:['names','v-diaspora'],eponyms:['names','v-epon'],iranian:['names','v-iran'],hungarian:['names','v-hun'],corpus:['sources','v-corpus'],data:['sources','v-data'],literature:['sources','v-literature']};
+const ALIAS={contacts:['names','v-map'],map:['names',null],diaspora:['names','v-diaspora'],eponyms:['names','v-epon'],iranian:['names','v-iran'],hungarian:['names','v-hun'],corpus:['sources','v-corpus'],data:['sources','v-data'],literature:['sources','v-literature']};
 function route(){let h=location.hash.slice(1),anc=null;if(ALIAS[h])[h,anc]=ALIAS[h];if(!VIEWS.includes(h))h='home';
  document.querySelectorAll('[data-view]').forEach(s=>s.hidden=s.dataset.view!==h);
  document.querySelectorAll('nav.tabs [data-v]').forEach(a=>{if(a.dataset.v===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
@@ -907,12 +933,12 @@ function buildMap(world,cau){
  let k=1;
  function rescale(t){k=t.k;root.attr('transform',t);mk.attr('r',d=>d.r*Math.pow(k,.25)/k).attr('stroke-width',1.2);
   lb.style('font-size',(12/k)+'px').attr('dy',d=>d.dy*Math.pow(k,.25)/k).style('stroke-width',(3/k)+'px').style('display',d=>((d.small&&k<12)||(document.getElementById(d.layer)&&!document.getElementById(d.layer).checked))?'none':null);
-  cauG.style('display',k>6?null:'none');}
+  cauG.style('display',k>6?null:'none');/*CONTACT-RS*/if(window.AOE_CONTACT)AOE_CONTACT.rescale(k);/*CONTACT-RS-END*/}
  const zoom=d3.zoom().scaleExtent([1,400]).translateExtent([[-900,-300],[W+1500,H+1000]]).on('zoom',ev=>rescale(ev.transform));
  svg.call(zoom);
  function fit(b,btn,instant){const [x0,y0]=P([b[3],b[0]]),[x1,y1]=P([b[1],b[2]]);const s=Math.min(400,.85/Math.max((x1-x0)/W,(y0-y1)/H));
   (instant?svg:svg.transition().duration(matchMedia('(prefers-reduced-motion: reduce)').matches?0:750)).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(s).translate(-(x0+x1)/2,-(y0+y1)/2));
-  document.querySelectorAll('#z-world,#z-cau,#z-ind,#z-na,#z-sa,#z-thread').forEach(x=>x.setAttribute('aria-pressed',x===btn));}
+  document.querySelectorAll('#z-world,#z-cau,#z-ind,#z-na,#z-sa,#z-thread,#z-contact').forEach(x=>x.setAttribute('aria-pressed',x===btn));}
  // bbox: [lon0, lat0, lon1, lat1]
  $('#z-world').onclick=e=>fit([-12,6,95,60],e.currentTarget);
  $('#z-cau').onclick=e=>{fit([46.15,39.95,46.8,40.35],e.currentTarget);showMonument('Gandzasar')};
@@ -924,10 +950,18 @@ function buildMap(world,cau){
  ['l-aia','l-list','l-thread'].forEach(id=>root.selectAll('.'+id).style('display',$('#'+id).checked?null:'none'));
  const on=(...ids)=>ids.forEach(id=>{const c=$('#'+id);if(!c.checked){c.checked=true;root.selectAll('.'+id).style('display',null)}});
  fit([-12,6,95,60],$('#z-world'),true);
- window.__resize=()=>{};
+/*CONTACT-API*/window.AOE_MAP={svg,root,P,curve,fit,slip,esc};/*CONTACT-API-END*/ window.__resize=()=>{};
 }
 
 
+/*SEARCH-FN*/window.AOE_OPEN=(kind,a)=>{if(!DATA)return false;const N=window.__NA,P=window.__PL;
+ if(kind==='person')showPerson(a,()=>showCity(DATA.persons.find(p=>p.id===a).city));
+ else if(kind==='monument')showMonument(a);
+ else if(kind==='example')showEnv(ENV.find(e=>e.id===a));
+ else if(kind==='thread')showThread(null);
+ else if(kind==='origin')showAiaOrig(N.orig.find(o=>o.n===a));
+ else if(kind==='galicia')showPL(P.places.find(p=>p.n===a));
+ return true};/*SEARCH-FN-END*/
 /* ---------- diaspora: slips ---------- */
 const fmt=n=>Number(n).toLocaleString('en');
 function hbars(rows,max){max=max||d3.max(rows,r=>r[1])||1;return rows.map(r=>`<div class="hbar"><span>${HD(r[0])}</span><div class="bar"><i style="width:${100*r[1]/max}%"></i></div><span class="num">${typeof r[2]==='string'?r[2]:fmt(r[1])}</span></div>`).join('')}
@@ -1098,5 +1132,6 @@ function draw(){const t=(q.value||'').toLowerCase().trim(),k=s.value;const R=D.f
 T.innerHTML=R.map(r=>`<tr><td><b>${E(r.h)}</b>${r.arm?`<br><span lang="hy">${E(r.arm)}</span>`:''}<br><span class="note">p. ${E(r.p)}</span></td><td>${E(r.e)}${r.o?`<br><span class="note">East: ${E(r.o)}</span>`:''}${r.n?`<br><span class="note">${E(r.n)}</span>`:''}</td><td>${r.s.split('; ').map(x=>E(ST[x]||x)).join('<br>')}</td><td>${E(r.x)}</td><td>${at(r.a)}</td></tr>`).join('');
 n.textContent=R.length+' / '+D.length;}
 q.addEventListener('input',draw);s.addEventListener('change',draw);draw();})();</script>
+<!--CONTACT-JS--><script src="data/site_contacts.js?v=20261224"></script><script src="contacts.js?v=20261224"></script><!--/CONTACT-JS--><!--SEARCH-JS--><script src="search.js?v=20261224"></script><!--/SEARCH-JS-->
 </body>
 </html>
