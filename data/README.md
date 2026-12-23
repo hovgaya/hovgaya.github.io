@@ -928,5 +928,164 @@ _CSV, 72 records / գրառում; to be confirmed; status: published_
 | `source` | string | Source citation | Աղբյուրի հղում |
 
 
+### D41
+
+**[`D41_szongott_surnames.csv`](D41_szongott_surnames.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Surnames, one row per headword  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Ազգանուններ՝ մեկ տող յուրաքանչյուր գլխաբառի համար  
+_CSV, 1183 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `record_id` | string |
+| `headword` | string |
+| `printed_page` | string |
+| `pdf_page` | string |
+| `armenian_script_printed` | string |
+| `etymology_szongott` | string |
+| `source_language_part3` | string |
+| `status_1897_part3` | string |
+| `part3_classes` | string |
+| `family_set` | string |
+| `eastern_parallel` | string |
+| `cross_references` | string |
+| `notes` | string |
+| `part3_check` | string |
+| `citation` | string |
+
+**[`D41_szongott_attestations.csv`](D41_szongott_attestations.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Name strings from the registers and newspapers, as Szongott cites them  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Անվանական կապակցություններ մատյաններից և թերթերից՝ ըստ Սոնգոտի մեջբերումների  
+_CSV, 1884 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `att_id` | string |
+| `record_id` | string |
+| `headword` | string |
+| `string_as_printed` | string |
+| `szongott_gloss` | string |
+| `source_as_cited` | string |
+| `source_type` | string |
+| `town` | string |
+| `volume` | string |
+| `page` | string |
+| `item_or_no` | string |
+| `year` | string |
+| `date` | string |
+| `given_name` | string |
+| `patronymic` | string |
+| `surname_or_byname` | string |
+| `honorific_or_formula` | string |
+| `pdf_page` | string |
+| `printed_page` | string |
+| `display_wording` | string |
+
+**[`D41_szongott_family_sets.csv`](D41_szongott_family_sets.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Family sets: surnames that Szongott ties to one family  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Ընտանեկան խմբեր՝ ազգանուններ, որոնք Սոնգոտը կապում է մեկ ընտանիքի  
+_CSV, 217 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `set_id` | string |
+| `meaning` | string |
+| `members` | string |
+| `evidence` | string |
+| `process` | string |
+| `link_to_file_08` | string |
+| `notes` | string |
+
+**[`D41_szongott_places.csv`](D41_szongott_places.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Places named in the entries  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Հոդվածներում հիշատակված վայրեր  
+_CSV, 96 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `form_in_source` | string |
+| `place_today` | string |
+| `county_or_region` | string |
+| `D33_or_other_link` | string |
+| `role_in_entries` | string |
+| `other_forms` | string |
+
+**[`D41_szongott_given_names.csv`](D41_szongott_given_names.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Given names, Part II of the book  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Անձնանուններ՝ գրքի II մասը  
+_CSV, 308 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `gn_id` | string |
+| `headword` | string |
+| `equivalents` | string |
+| `sex` | string |
+| `armenian_form` | string |
+| `etymology_szongott` | string |
+| `source_language_szongott` | string |
+| `printed_page` | string |
+| `pdf_page` | string |
+| `same_as_surname` | string |
+| `notes` | string |
+| `check` | string |
+
+**[`D41_szongott_name_changes.csv`](D41_szongott_name_changes.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Official name changes of Armenian families, 1800–1893 (Századunk névváltoztatásai, 1895)  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Հայ ընտանիքների պաշտոնական անվանափոխությունները, 1800–1893 (Századunk névváltoztatásai, 1895)  
+_CSV, 20 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `nc_id` | string |
+| `new_name` | string |
+| `old_name` | string |
+| `given_name` | string |
+| `family_members` | string |
+| `occupation` | string |
+| `residence_printed` | string |
+| `residence_today` | string |
+| `country` | string |
+| `lat` | string |
+| `lon` | string |
+| `geonames_id` | string |
+| `authority` | string |
+| `decree_no` | string |
+| `year` | string |
+| `register_page` | string |
+| `register_pdf_page` | string |
+| `szongott_old_record` | string |
+| `szongott_new_record` | string |
+| `armenian_confidence` | string |
+| `relation` | string |
+| `evidence` | string |
+| `notes` | string |
+| `check` | string |
+| `citation` | string |
+
+**[`D41_szongott_migration.csv`](D41_szongott_migration.csv)**: Armenian surnames and given names of Hungary, after Szongott 1898: Origins and moves of families, for mapping  
+Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898)՝ Ընտանիքների ծագումն ու տեղափոխությունները՝ քարտեզագրման համար  
+_CSV, 85 records / գրառում; CC BY 4.0; status: published_
+
+| column | type |
+|---|---|
+| `mig_id` | string |
+| `szongott_record` | string |
+| `headword` | string |
+| `family_set` | string |
+| `from_place` | string |
+| `from_today` | string |
+| `from_country` | string |
+| `from_lat` | string |
+| `from_lon` | string |
+| `from_geonames` | string |
+| `from_level` | string |
+| `to_place` | string |
+| `to_today` | string |
+| `to_country` | string |
+| `to_lat` | string |
+| `to_lon` | string |
+| `to_geonames` | string |
+| `to_level` | string |
+| `period` | string |
+| `movement_type` | string |
+| `evidence` | string |
+| `source` | string |
+| `check` | string |
+
 ---
 Contact / Կապ: gayanehovhannisyan65@gmail.com · ORCID 0000-0002-3480-3755

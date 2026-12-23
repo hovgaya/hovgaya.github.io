@@ -3758,6 +3758,599 @@
      }
     ]
    }
+  },
+  {
+   "name": "d41-szongott-surnames",
+   "path": "data/D41_szongott_surnames.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Surnames, one row per headword",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Ազգանուններ՝ մեկ տող յուրաքանչյուր գլխաբառի համար",
+   "bytes": 488387,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "record_id",
+      "type": "string"
+     },
+     {
+      "name": "headword",
+      "type": "string"
+     },
+     {
+      "name": "printed_page",
+      "type": "integer"
+     },
+     {
+      "name": "pdf_page",
+      "type": "integer"
+     },
+     {
+      "name": "armenian_script_printed",
+      "type": "string"
+     },
+     {
+      "name": "etymology_szongott",
+      "type": "string"
+     },
+     {
+      "name": "source_language_part3",
+      "type": "string"
+     },
+     {
+      "name": "status_1897_part3",
+      "type": "string"
+     },
+     {
+      "name": "part3_classes",
+      "type": "string"
+     },
+     {
+      "name": "family_set",
+      "type": "string"
+     },
+     {
+      "name": "eastern_parallel",
+      "type": "string"
+     },
+     {
+      "name": "cross_references",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     },
+     {
+      "name": "part3_check",
+      "type": "string"
+     },
+     {
+      "name": "citation",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d41-szongott-attestations",
+   "path": "data/D41_szongott_attestations.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Name strings from the registers and newspapers, as Szongott cites them",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Անվանական կապակցություններ մատյաններից և թերթերից՝ ըստ Սոնգոտի մեջբերումների",
+   "bytes": 418250,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "att_id",
+      "type": "string"
+     },
+     {
+      "name": "record_id",
+      "type": "string"
+     },
+     {
+      "name": "headword",
+      "type": "string"
+     },
+     {
+      "name": "string_as_printed",
+      "type": "string"
+     },
+     {
+      "name": "szongott_gloss",
+      "type": "string"
+     },
+     {
+      "name": "source_as_cited",
+      "type": "string"
+     },
+     {
+      "name": "source_type",
+      "type": "string"
+     },
+     {
+      "name": "town",
+      "type": "string"
+     },
+     {
+      "name": "volume",
+      "type": "string"
+     },
+     {
+      "name": "page",
+      "type": "string"
+     },
+     {
+      "name": "item_or_no",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "string"
+     },
+     {
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "name": "given_name",
+      "type": "string"
+     },
+     {
+      "name": "patronymic",
+      "type": "string"
+     },
+     {
+      "name": "surname_or_byname",
+      "type": "string"
+     },
+     {
+      "name": "honorific_or_formula",
+      "type": "string"
+     },
+     {
+      "name": "pdf_page",
+      "type": "integer"
+     },
+     {
+      "name": "printed_page",
+      "type": "integer"
+     },
+     {
+      "name": "display_wording",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d41-szongott-family-sets",
+   "path": "data/D41_szongott_family_sets.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Family sets: surnames that Szongott ties to one family",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Ընտանեկան խմբեր՝ ազգանուններ, որոնք Սոնգոտը կապում է մեկ ընտանիքի",
+   "bytes": 39923,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "set_id",
+      "type": "string"
+     },
+     {
+      "name": "meaning",
+      "type": "string"
+     },
+     {
+      "name": "members",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "process",
+      "type": "string"
+     },
+     {
+      "name": "link_to_file_08",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d41-szongott-places",
+   "path": "data/D41_szongott_places.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Places named in the entries",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Հոդվածներում հիշատակված վայրեր",
+   "bytes": 8873,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "form_in_source",
+      "type": "string"
+     },
+     {
+      "name": "place_today",
+      "type": "string"
+     },
+     {
+      "name": "county_or_region",
+      "type": "string"
+     },
+     {
+      "name": "D33_or_other_link",
+      "type": "string"
+     },
+     {
+      "name": "role_in_entries",
+      "type": "string"
+     },
+     {
+      "name": "other_forms",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d41-szongott-given-names",
+   "path": "data/D41_szongott_given_names.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Given names, Part II of the book",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Անձնանուններ՝ գրքի II մասը",
+   "bytes": 62098,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "gn_id",
+      "type": "string"
+     },
+     {
+      "name": "headword",
+      "type": "string"
+     },
+     {
+      "name": "equivalents",
+      "type": "string"
+     },
+     {
+      "name": "sex",
+      "type": "string"
+     },
+     {
+      "name": "armenian_form",
+      "type": "string"
+     },
+     {
+      "name": "etymology_szongott",
+      "type": "string"
+     },
+     {
+      "name": "source_language_szongott",
+      "type": "string"
+     },
+     {
+      "name": "printed_page",
+      "type": "integer"
+     },
+     {
+      "name": "pdf_page",
+      "type": "integer"
+     },
+     {
+      "name": "same_as_surname",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     },
+     {
+      "name": "check",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d41-szongott-name-changes",
+   "path": "data/D41_szongott_name_changes.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Official name changes of Armenian families, 1800–1893 (Századunk névváltoztatásai, 1895)",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Հայ ընտանիքների պաշտոնական անվանափոխությունները, 1800–1893 (Századunk névváltoztatásai, 1895)",
+   "bytes": 11988,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "nc_id",
+      "type": "string"
+     },
+     {
+      "name": "new_name",
+      "type": "string"
+     },
+     {
+      "name": "old_name",
+      "type": "string"
+     },
+     {
+      "name": "given_name",
+      "type": "string"
+     },
+     {
+      "name": "family_members",
+      "type": "string"
+     },
+     {
+      "name": "occupation",
+      "type": "string"
+     },
+     {
+      "name": "residence_printed",
+      "type": "string"
+     },
+     {
+      "name": "residence_today",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "string"
+     },
+     {
+      "name": "lon",
+      "type": "string"
+     },
+     {
+      "name": "geonames_id",
+      "type": "string"
+     },
+     {
+      "name": "authority",
+      "type": "string"
+     },
+     {
+      "name": "decree_no",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "string"
+     },
+     {
+      "name": "register_page",
+      "type": "string"
+     },
+     {
+      "name": "register_pdf_page",
+      "type": "string"
+     },
+     {
+      "name": "szongott_old_record",
+      "type": "string"
+     },
+     {
+      "name": "szongott_new_record",
+      "type": "string"
+     },
+     {
+      "name": "armenian_confidence",
+      "type": "string"
+     },
+     {
+      "name": "relation",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     },
+     {
+      "name": "check",
+      "type": "string"
+     },
+     {
+      "name": "citation",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d41-szongott-migration",
+   "path": "data/D41_szongott_migration.csv",
+   "title": "Armenian surnames and given names of Hungary, after Szongott 1898 — Origins and moves of families, for mapping",
+   "description": "Հունգարիայի հայերի ազգանուններն ու անձնանունները՝ ըստ Սոնգոտի (1898) — Ընտանիքների ծագումն ու տեղափոխությունները՝ քարտեզագրման համար",
+   "bytes": 23551,
+   "aoe_dataset": "D41",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html#hungarian",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "mig_id",
+      "type": "string"
+     },
+     {
+      "name": "szongott_record",
+      "type": "string"
+     },
+     {
+      "name": "headword",
+      "type": "string"
+     },
+     {
+      "name": "family_set",
+      "type": "string"
+     },
+     {
+      "name": "from_place",
+      "type": "string"
+     },
+     {
+      "name": "from_today",
+      "type": "string"
+     },
+     {
+      "name": "from_country",
+      "type": "string"
+     },
+     {
+      "name": "from_lat",
+      "type": "string"
+     },
+     {
+      "name": "from_lon",
+      "type": "string"
+     },
+     {
+      "name": "from_geonames",
+      "type": "string"
+     },
+     {
+      "name": "from_level",
+      "type": "string"
+     },
+     {
+      "name": "to_place",
+      "type": "string"
+     },
+     {
+      "name": "to_today",
+      "type": "string"
+     },
+     {
+      "name": "to_country",
+      "type": "string"
+     },
+     {
+      "name": "to_lat",
+      "type": "string"
+     },
+     {
+      "name": "to_lon",
+      "type": "string"
+     },
+     {
+      "name": "to_geonames",
+      "type": "string"
+     },
+     {
+      "name": "to_level",
+      "type": "string"
+     },
+     {
+      "name": "period",
+      "type": "string"
+     },
+     {
+      "name": "movement_type",
+      "type": "string"
+     },
+     {
+      "name": "evidence",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "check",
+      "type": "string"
+     }
+    ]
+   }
   }
  ]
 }
