@@ -507,6 +507,6 @@ document.querySelectorAll('.aoe-intro').forEach(b=>{const k=b.dataset.k,op=docum
  b.querySelectorAll('.lg button').forEach(x=>x.onclick=()=>lang(x.dataset.l));lang(AOE.lang());
  const K='aoe-intro2-'+k,show=(v,sv)=>{b.hidden=!v;if(op)op.hidden=v;if(sv!==false)W(K,v?'open':'closed')};
  b.querySelector('.x').onclick=()=>show(false);if(op)op.onclick=()=>{show(true);lang(AOE.lang())};{const st=S(K),over=b.classList.contains('over'),small=matchMedia('(max-width:760px)').matches;if(k==='about')show(true,false);else if(over){if(small)show(false,false);else if(st===null){show(true,false);W(K,'seen')}else show(st==='open',false)}else show(st!=='closed',false);}});})();</script>
-<!--SEARCH-JS--><script src="search.js?v=20261224"></script><!--/SEARCH-JS-->
+<!--SEARCH-JS--><script src="search.js?v=20261225"></script><!--/SEARCH-JS-->
 </body>
 </html>
