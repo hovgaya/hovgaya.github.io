@@ -372,7 +372,7 @@ _ZIP; CC BY 4.0; status: published_
 
 **[`D20_wikidata_armenian_names.csv`](D20_wikidata_armenian_names.csv)**: Armenian names in Wikidata and English Wikipedia  
 Հայոց անունները Վիքիտվյալներում և անգլերեն Վիքիպեդիայում  
-_CSV, 5581 records / գրառում; CC BY 4.0; status: published_
+_CSV, 5339 records / գրառում; CC BY 4.0; status: published_
 
 | column | type | meaning | նշանակություն |
 |---|---|---|---|

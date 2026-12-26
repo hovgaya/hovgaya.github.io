@@ -1274,7 +1274,7 @@
    "path": "data/aoe_whole_form_change.zip",
    "title": "Whole-form replacement in the immigration records",
    "description": "Ամբողջ ձևի փոխարինումը ներգաղթի գրառումներում",
-   "bytes": 13014,
+   "bytes": 9550,
    "aoe_dataset": "D18",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/index.html",
@@ -1293,7 +1293,7 @@
    "path": "data/D20_wikidata_armenian_names.csv",
    "title": "Armenian names in Wikidata and English Wikipedia",
    "description": "Հայոց անունները Վիքիտվյալներում և անգլերեն Վիքիպեդիայում",
-   "bytes": 4265120,
+   "bytes": 4115285,
    "aoe_dataset": "D20",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/index.html",
@@ -1478,7 +1478,7 @@
      }
     ]
    },
-   "aoe_records": 5581
+   "aoe_records": 5339
   },
   {
    "name": "d21_stanislawow_registers_names",
