@@ -136,7 +136,7 @@ header h1{font-size:17px;margin:0;font-weight:600}header small{color:var(--muted
 </div>
 <div id="lay">
   <div><div id="list"></div><button type="button" id="more" hidden></button></div>
-  <div id="rec"><p class="note"><span data-lang="en">Choose an inscription from the list, or open a record directly with its number in the address, e.g. ciae.html#v5-n27.</span><span data-lang="hy" lang="hy">Ընտրեք արձանագրությունը ցանկից կամ բացեք գրառումն անմիջապես՝ հասցեում նշելով համարը, օր.՝ ciae.html#v5-n27։</span></p></div>
+  <div id="rec"><p class="note"><span data-lang="en">Choose an inscription from the list, or open a record directly with its number in the address, e.g. ciae.html#v5-n27.</span><span data-lang="hy" lang="hy">Արձանագրությունն ընտրեք ցանկից կամ գրառումն անմիջապես բացեք՝ հասցեում նշելով համարը, օր.՝ ciae.html#v5-n27։</span></p></div>
 </div>
 
 <section class="src">
@@ -225,6 +225,6 @@ document.querySelectorAll('.aoe-intro').forEach(b=>{const k=b.dataset.k,op=docum
  b.querySelectorAll('.lg button').forEach(x=>x.onclick=()=>lang(x.dataset.l));lang(AOE.lang());
  const K='aoe-intro2-'+k,show=(v,sv)=>{b.hidden=!v;if(op)op.hidden=v;if(sv!==false)W(K,v?'open':'closed')};
  b.querySelector('.x').onclick=()=>show(false);if(op)op.onclick=()=>{show(true);lang(AOE.lang())};{const st=S(K),over=b.classList.contains('over'),small=matchMedia('(max-width:760px)').matches;if(k==='about')show(true,false);else if(over){if(small)show(false,false);else if(st===null){show(true,false);W(K,'seen')}else show(st==='open',false)}else show(st!=='closed',false);}});})();</script>
-<!--SEARCH-JS--><script src="search.js?v=20261226"></script><!--/SEARCH-JS-->
+<!--SEARCH-JS--><script src="search.js?v=20261226b"></script><!--/SEARCH-JS-->
 </body>
 </html>

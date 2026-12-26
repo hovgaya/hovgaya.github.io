@@ -184,7 +184,7 @@
     out.hidden = false; inp.setAttribute('aria-expanded', 'true');
     if (!IX) { out.innerHTML = '<p class="m">' + TT('Loading the names…', 'Անունները բեռնվում են…') + '</p>'; return; }
     const f = find(text);
-    if (!f) { out.innerHTML = '<p class="m">' + TT('Type at least two letters.', 'Մուտքագրեք առնվազն երկու տառ։') + '</p>'; return; }
+    if (!f) { out.innerHTML = '<p class="m">' + TT('Type at least two letters.', 'Առնվազն երկու տառ մուտքագրեք։') + '</p>'; return; }
     const by = {}, top = {}; f.hits.forEach((h, i) => { if (!by[h.s.g]) { by[h.s.g] = []; top[h.s.g] = f.best[i]; } by[h.s.g].push(h); });
     let html = '';
     /* the group with the closest match comes first */
@@ -194,7 +194,7 @@
       html += '<section><h3>' + TT(en, hy) + ' <small>' + num(a.length) + '</small></h3><ul>' + a.slice(0, lim).map(h => line(h, f.q)).join('') + '</ul>'
         + (a.length > lim ? (open === g ? '<p class="m">' + TT('The first ' + MANY + ' are shown. Add letters to narrow the search.', 'Ցուցադրված են առաջին ' + MANY + '-ը։ Որոնումը նեղացնելու համար ավելացրեք տառեր։') + '</p>' : '<button type="button" data-more="' + g + '">' + TT('Show all', 'Ցույց տալ բոլորը') + ' (' + num(Math.min(a.length, MANY)) + (a.length > MANY ? '+' : '') + ')</button>') : '') + '</section>';
     }
-    if (!html) html = '<p class="m">' + TT('No name found. Try fewer letters or another spelling.', 'Անուն չի գտնվել։ Փորձեք ավելի քիչ տառ կամ այլ գրություն։') + '</p>';
+    if (!html) html = '<p class="m">' + TT('No name found. Try fewer letters or another spelling.', 'Անուն չի գտնվել։ Ավելի քիչ տառ կամ այլ գրություն փորձեք։') + '</p>';
     /* the texts of the Divan are Armenian: offered only for an Armenian word */
     if (/[ա-ևԱ-Ֆ]{3}/.test(text)) html += '<p class="m"><a href="' + esc(href('ciae:' + text)) + '" data-go="ciae:' + esc(text) + '">' + TT('Look for “' + esc(text) + '” in the texts of the Divan inscriptions', 'Որոնել «' + esc(text) + '» բառը Դիվանի արձանագրությունների տեքստերում') + ' →</a></p>';
     out.innerHTML = html;
