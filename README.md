@@ -49,6 +49,6 @@ Contact / Կապ: gayanehovhannisyan65@gmail.com
 
 ## Licences / Արտոնագրեր
 
-Site code: all rights reserved. Datasets keep their own open licences; see [LICENSES.md](LICENSES.md). To cite the project, see [CITATION.cff](CITATION.cff).
+Site code: all rights reserved. Datasets keep their own open licences; see [LICENSES.md](LICENSES.md). To cite the project, see [CITATION.cff](CITATION.cff). The datasets are archived on Zenodo: [https://doi.org/10.5281/zenodo.25693336](https://doi.org/10.5281/zenodo.25693336).
 
 Կայքի ծածկագիր՝ բոլոր իրավունքները պաշտպանված են։ Տվյալների հավաքածուները պահպանում են իրենց բաց արտոնագրերը՝ տե՛ս [LICENSES.md](LICENSES.md)։ Նախագիծը հղելու համար՝ տե՛ս [CITATION.cff](CITATION.cff)։

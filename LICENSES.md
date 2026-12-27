@@ -41,4 +41,6 @@ are reserved in all cases.
 
 Hovhannisyan, G. R. (2026). *Armenian Onomastic Ecology (AOE)* [research platform: website, datasets and software]. https://hovgaya.github.io/
 
+Hovhannisyan, G. R. (2026). *Armenian Onomastic Ecology (AOE): Datasets on Armenian Personal Names, Place Names and Monuments* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25693336
+
 Contact: gayanehovhannisyan65@gmail.com
