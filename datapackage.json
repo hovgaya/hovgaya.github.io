@@ -4653,6 +4653,366 @@
      }
     ]
    }
+  },
+  {
+   "name": "d46-nor-census",
+   "path": "data/D46_nor_census.csv",
+   "title": "Names with Նոր, ‘new’: settlements and monuments — Census of names, with the older name, date, history and source",
+   "description": "Նոր-ով անուններ. բնակավայրեր և հուշարձաններ — Անունների ցանկ՝ հին անունով, թվականով, պատմությամբ և աղբյուրով",
+   "bytes": 133889,
+   "aoe_dataset": "D46",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "census_id",
+      "type": "string",
+      "description": "Record number",
+      "description_hy": "Գրառման համար"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "settlement or monument",
+      "description_hy": "բնակավայր կամ հուշարձան"
+     },
+     {
+      "name": "kind_hy",
+      "type": "string"
+     },
+     {
+      "name": "name_hy",
+      "type": "string",
+      "description": "Name in Armenian, as in the source",
+      "description_hy": "Հայերեն անունը՝ ըստ աղբյուրի"
+     },
+     {
+      "name": "type",
+      "type": "string",
+      "description": "Type of place or monument",
+      "description_hy": "Վայրի կամ հուշարձանի տեսակը"
+     },
+     {
+      "name": "type_hy",
+      "type": "string"
+     },
+     {
+      "name": "name_class",
+      "type": "string",
+      "description": "transfer; transfer? (to check); descriptive; uncertain; named after a settlement with Նոր",
+      "description_hy": "փոխանցված; հնարավոր փոխանցում; նկարագրական; անորոշ; Նոր-ով բնակավայրի անունով"
+     },
+     {
+      "name": "name_class_hy",
+      "type": "string"
+     },
+     {
+      "name": "older_name_hy",
+      "type": "string",
+      "description": "The older name that Նոր repeats",
+      "description_hy": "Նոր-ով կրկնված հին անունը"
+     },
+     {
+      "name": "older_name",
+      "type": "string",
+      "description": "The same in Latin letters, with today’s name",
+      "description_hy": "Նույնը՝ լատինատառ, այժմյան անվամբ"
+     },
+     {
+      "name": "older_lat",
+      "type": "string",
+      "description": "Older place, latitude; empty when it is not certain which place is meant",
+      "description_hy": "Հին վայրի լայնությունը. դատարկ է, եթե վայրը հստակ չէ"
+     },
+     {
+      "name": "older_lon",
+      "type": "string",
+      "description": "Older place, longitude",
+      "description_hy": "Հին վայրի երկայնությունը"
+     },
+     {
+      "name": "distance_km",
+      "type": "string",
+      "description": "Straight-line distance between the two places",
+      "description_hy": "Երկու վայրերի ուղիղ հեռավորությունը"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "Transfers only. A: a source states the older place; B: a source gives the date or earlier name, the older place is read from the name; C: only the form of the name",
+      "description_hy": "Միայն փոխանցումներ. A՝ հին վայրը նշված է աղբյուրում, B՝ աղբյուրը տալիս է թվականը կամ նախկին անունը, C՝ միայն անվան ձևը"
+     },
+     {
+      "name": "evidence_hy",
+      "type": "string"
+     },
+     {
+      "name": "how_named",
+      "type": "string",
+      "description": "founded under this name; existing place renamed; empty when not known",
+      "description_hy": "հիմնադրվել է այս անունով, վերանվանվել է, դատարկ՝ անհայտ"
+     },
+     {
+      "name": "how_named_hy",
+      "type": "string"
+     },
+     {
+      "name": "year_or_period",
+      "type": "string",
+      "description": "Year of the name or, failing that, of the monument",
+      "description_hy": "Անվան կամ, եթե չկա, հուշարձանի թվականը"
+     },
+     {
+      "name": "year_source",
+      "type": "string",
+      "description": "Source of the year",
+      "description_hy": "Թվականի աղբյուրը"
+     },
+     {
+      "name": "earlier_name_hy",
+      "type": "string",
+      "description": "What the place was called before",
+      "description_hy": "Վայրի նախկին անունը"
+     },
+     {
+      "name": "history",
+      "type": "string",
+      "description": "What the source says, summarised",
+      "description_hy": "Աղբյուրի ամփոփ տեղեկությունը"
+     },
+     {
+      "name": "history_hy",
+      "type": "string"
+     },
+     {
+      "name": "history_source",
+      "type": "string",
+      "description": "Source of the history",
+      "description_hy": "Պատմության աղբյուրը"
+     },
+     {
+      "name": "name_status",
+      "type": "string",
+      "description": "Whether the name is in use",
+      "description_hy": "Անվան գործածությունը"
+     },
+     {
+      "name": "name_status_hy",
+      "type": "string"
+     },
+     {
+      "name": "other_name",
+      "type": "string",
+      "description": "Another name of the place",
+      "description_hy": "Վայրի մեկ այլ անունը"
+     },
+     {
+      "name": "country_in_source",
+      "type": "string",
+      "description": "Country label of GeoNames or Wikidata",
+      "description_hy": "Երկիրը՝ ըստ GeoNames-ի կամ Wikidata-ի"
+     },
+     {
+      "name": "place_note",
+      "type": "string",
+      "description": "Region or district",
+      "description_hy": "Շրջանը կամ թաղամասը"
+     },
+     {
+      "name": "lat",
+      "type": "string",
+      "description": "Latitude",
+      "description_hy": "Լայնություն"
+     },
+     {
+      "name": "lon",
+      "type": "string",
+      "description": "Longitude",
+      "description_hy": "Երկայնություն"
+     },
+     {
+      "name": "register_id",
+      "type": "string",
+      "description": "Number in the state register of monuments of Armenia, from Wikidata",
+      "description_hy": "ՀՀ հուշարձանների պետական ցուցակի համարը՝ Wikidata-ից"
+     },
+     {
+      "name": "operations",
+      "type": "string",
+      "description": "AOE coding: SEGMENT:operation:function kept (1)",
+      "description_hy": "AOE կոդավորումը"
+     },
+     {
+      "name": "transfer_id",
+      "type": "string",
+      "description": "Record in D46_name_transfer.csv",
+      "description_hy": "Գրառումը D46_name_transfer.csv-ում"
+     },
+     {
+      "name": "record_sources",
+      "type": "string",
+      "description": "Where the name was found",
+      "description_hy": "Որտեղ է գտնվել անունը"
+     },
+     {
+      "name": "name_variants",
+      "type": "string",
+      "description": "Other spellings in the sources",
+      "description_hy": "Այլ գրություններ"
+     },
+     {
+      "name": "check",
+      "type": "string",
+      "description": "What remains to be checked",
+      "description_hy": "Ինչ է մնում ստուգել"
+     }
+    ]
+   }
+  },
+  {
+   "name": "d46-name-transfer",
+   "path": "data/D46_name_transfer.csv",
+   "title": "Names with Նոր, ‘new’: settlements and monuments — Transfers of names, coded by route, agent and role",
+   "description": "Նոր-ով անուններ. բնակավայրեր և հուշարձաններ — Անունների փոխանցումներ՝ կոդավորված ըստ ուղու, կատարողի և դերի",
+   "bytes": 30401,
+   "aoe_dataset": "D46",
+   "aoe_status": "published",
+   "aoe_page": "https://hovgaya.github.io/index.html",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://hovgaya.github.io/LICENSES.md"
+    }
+   ],
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "transfer_id",
+      "type": "string"
+     },
+     {
+      "name": "evidence_group",
+      "type": "string"
+     },
+     {
+      "name": "new_name",
+      "type": "string"
+     },
+     {
+      "name": "new_name_hy",
+      "type": "string"
+     },
+     {
+      "name": "older_name",
+      "type": "string"
+     },
+     {
+      "name": "older_name_hy",
+      "type": "string"
+     },
+     {
+      "name": "new_place",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "type": "string"
+     },
+     {
+      "name": "lon",
+      "type": "string"
+     },
+     {
+      "name": "older_lat",
+      "type": "string"
+     },
+     {
+      "name": "older_lon",
+      "type": "string"
+     },
+     {
+      "name": "distance_km",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "string"
+     },
+     {
+      "name": "year_basis",
+      "type": "string"
+     },
+     {
+      "name": "new_entity",
+      "type": "string"
+     },
+     {
+      "name": "route",
+      "type": "string"
+     },
+     {
+      "name": "route_hy",
+      "type": "string"
+     },
+     {
+      "name": "people_moved_from_older_place",
+      "type": "string"
+     },
+     {
+      "name": "agent",
+      "type": "string"
+     },
+     {
+      "name": "role_home",
+      "type": "string"
+     },
+     {
+      "name": "role_ownership",
+      "type": "string"
+     },
+     {
+      "name": "role_continuity",
+      "type": "string"
+     },
+     {
+      "name": "operations",
+      "type": "string"
+     },
+     {
+      "name": "older_entity_after",
+      "type": "string"
+     },
+     {
+      "name": "later_change",
+      "type": "string"
+     },
+     {
+      "name": "evidential_status",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "check",
+      "type": "string"
+     }
+    ]
+   }
   }
  ]
 }

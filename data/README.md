@@ -1157,5 +1157,85 @@ _CSV, 85 records / գրառում; CC BY 4.0; status: published_
 | `source` | string |
 | `check` | string |
 
+### D46
+
+**[`D46_nor_census.csv`](D46_nor_census.csv)**: Names with Նոր, ‘new’: settlements and monuments: Census of names, with the older name, date, history and source  
+Նոր-ով անուններ. բնակավայրեր և հուշարձաններ՝ Անունների ցանկ՝ հին անունով, թվականով, պատմությամբ և աղբյուրով  
+_CSV, 263 records / գրառում; CC BY-SA 4.0; status: published; notes: [`D46_README.md`](D46_README.md)_
+
+| column | type |
+|---|---|
+| `census_id` | string |
+| `kind` | string |
+| `kind_hy` | string |
+| `name_hy` | string |
+| `type` | string |
+| `type_hy` | string |
+| `name_class` | string |
+| `name_class_hy` | string |
+| `older_name_hy` | string |
+| `older_name` | string |
+| `older_lat` | string |
+| `older_lon` | string |
+| `distance_km` | string |
+| `evidence` | string |
+| `evidence_hy` | string |
+| `how_named` | string |
+| `how_named_hy` | string |
+| `year_or_period` | string |
+| `year_source` | string |
+| `earlier_name_hy` | string |
+| `history` | string |
+| `history_hy` | string |
+| `history_source` | string |
+| `name_status` | string |
+| `name_status_hy` | string |
+| `other_name` | string |
+| `country_in_source` | string |
+| `place_note` | string |
+| `lat` | string |
+| `lon` | string |
+| `register_id` | string |
+| `operations` | string |
+| `transfer_id` | string |
+| `record_sources` | string |
+| `name_variants` | string |
+| `check` | string |
+
+**[`D46_name_transfer.csv`](D46_name_transfer.csv)**: Names with Նոր, ‘new’: settlements and monuments: Transfers of names, coded by route, agent and role  
+Նոր-ով անուններ. բնակավայրեր և հուշարձաններ՝ Անունների փոխանցումներ՝ կոդավորված ըստ ուղու, կատարողի և դերի  
+_CSV, 60 records / գրառում; CC BY-SA 4.0; status: published; notes: [`D46_README.md`](D46_README.md)_
+
+| column | type |
+|---|---|
+| `transfer_id` | string |
+| `evidence_group` | string |
+| `new_name` | string |
+| `new_name_hy` | string |
+| `older_name` | string |
+| `older_name_hy` | string |
+| `new_place` | string |
+| `lat` | string |
+| `lon` | string |
+| `older_lat` | string |
+| `older_lon` | string |
+| `distance_km` | string |
+| `year` | string |
+| `year_basis` | string |
+| `new_entity` | string |
+| `route` | string |
+| `route_hy` | string |
+| `people_moved_from_older_place` | string |
+| `agent` | string |
+| `role_home` | string |
+| `role_ownership` | string |
+| `role_continuity` | string |
+| `operations` | string |
+| `older_entity_after` | string |
+| `later_change` | string |
+| `evidential_status` | string |
+| `source` | string |
+| `check` | string |
+
 ---
 Contact / Կապ: gayanehovhannisyan65@gmail.com · ORCID 0000-0002-3480-3755
