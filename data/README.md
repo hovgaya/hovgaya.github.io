@@ -270,7 +270,7 @@ _CSV, 1 records / գրառում; CC BY 4.0; status: published_
 
 **[`chronotope_names.csv`](chronotope_names.csv)**: Chronotope, 3026 BC – AD 2026 — Dated place-names  
 Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Թվագրված տեղանուններ  
-_CSV, 2959 records / գրառում; CC BY 4.0; status: published_
+_CSV, 6437 records / գրառում; CC BY 4.0; status: published_
 
 | column | type | meaning | նշանակություն |
 |---|---|---|---|
@@ -283,11 +283,11 @@ _CSV, 2959 records / գրառում; CC BY 4.0; status: published_
 | `lang` | string | Language of the form | Ձևի լեզուն |
 | `start` | integer | Start year (negative = BC) | Սկզբի տարի (բացասական՝ մ.թ.ա.) |
 | `end` | integer | End year (negative = BC) | Վերջի տարի (բացասական՝ մ.թ.ա.) |
-| `prec` | string |  |  |
+| `prec` | string | Date basis, position and, for settlements before 1915, what each source says of the population | Թվագրման հիմքը, դիրքը և, մինչև 1915 թ. բնակավայրերի համար, յուրաքանչյուր աղբյուրի վկայությունը բնակչության մասին |
 | `layer` | string |  |  |
 | `src` | string |  |  |
 | `uri` | string |  |  |
-| `status` | string |  |  |
+| `status` | string | State of the name today: continues; replaced; missing = in the source, not found in GeoNames, position approximate; check = GeoNames has only a similar name, or several; empty = not assessed | Անվան այսօրվա վիճակը. continues՝ շարունակվում է, replaced՝ փոխարինված է, missing՝ կա աղբյուրում, GeoNames-ում չի գտնվել, դիրքը մոտավոր է, check՝ միայն նման անուն կամ մի քանի համանուն, դատարկ՝ գնահատված չէ |
 
 **[`chronotope.json`](chronotope.json)**: Chronotope, 3026 BC – AD 2026 — Chronotope records, compact JSON as used by the map  
 Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Քրոնոտոպի գրառումներ՝ քարտեզի կոմպակտ JSON  

@@ -842,7 +842,7 @@
    "path": "data/chronotope_names.csv",
    "title": "Chronotope, 3026 BC – AD 2026 — Dated place-names",
    "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Թվագրված տեղանուններ",
-   "bytes": 807253,
+   "bytes": 3006129,
    "aoe_dataset": "D16",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/chronotope.html",
@@ -911,7 +911,9 @@
      },
      {
       "name": "prec",
-      "type": "string"
+      "type": "string",
+      "description": "Date basis, position and, for settlements before 1915, what each source says of the population",
+      "description_hy": "Թվագրման հիմքը, դիրքը և, մինչև 1915 թ. բնակավայրերի համար, յուրաքանչյուր աղբյուրի վկայությունը բնակչության մասին"
      },
      {
       "name": "layer",
@@ -927,18 +929,20 @@
      },
      {
       "name": "status",
-      "type": "string"
+      "type": "string",
+      "description": "State of the name today: continues; replaced; missing = in the source, not found in GeoNames, position approximate; check = GeoNames has only a similar name, or several; empty = not assessed",
+      "description_hy": "Անվան այսօրվա վիճակը. continues՝ շարունակվում է, replaced՝ փոխարինված է, missing՝ կա աղբյուրում, GeoNames-ում չի գտնվել, դիրքը մոտավոր է, check՝ GeoNames-ում կա միայն նման անուն կամ մի քանի համանուն, դատարկ՝ գնահատված չէ"
      }
     ]
    },
-   "aoe_records": 2959
+   "aoe_records": 6437
   },
   {
    "name": "chronotope",
    "path": "data/chronotope.json",
    "title": "Chronotope, 3026 BC – AD 2026 — Chronotope records, compact JSON as used by the map",
    "description": "Քրոնոտոպ, մ.թ.ա. 3026 – մ.թ. 2026 — Քրոնոտոպի գրառումներ՝ քարտեզի կոմպակտ JSON",
-   "bytes": 617349,
+   "bytes": 2757324,
    "aoe_dataset": "D16",
    "aoe_status": "published",
    "aoe_page": "https://hovgaya.github.io/chronotope.html",
